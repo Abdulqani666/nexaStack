@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexaStack · Software & Digital Solutions</title>
+<meta name="description" content="NexaStack builds mobile apps, websites and databases for businesses in Somalia, in Somali and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident software studio talking plainly to business owners
+   IDEA: a studio desk at night — laptop full of code, phone showing the finished app
+   PICTURE: glowing laptop + phone with the NexaStack mark on a deep blue field
+   COLOUR and TYPE: navy #071a3d field, electric blue #1a6dff, white; Plus Jakarta Sans + Inter
+   LAYOUT: dark hero with stats, white service row, portfolio cards, about + steps, blue CTA band, dark footer */
+:root{color-scheme:light dark;--bg:light-dark(#f4f7fd,#081329);--card:light-dark(#ffffff,#0f1f3f);--ink:light-dark(#0b1630,#e8eefc);--soft:light-dark(#4a5876,#9fb0d3);--line:light-dark(#dbe4f5,#1f3361);--blue:#1a6dff;--blueInk:light-dark(#0f5be0,#5d9bff);--navy:#071a3d;--navy2:#0b2a66}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(40px,6vw,68px);font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;letter-spacing:-.01em}
+h3{font-size:18px;font-weight:700}
+p{margin:0}a{color:inherit}
+.band{padding:clamp(40px,5vw,80px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.kick{display:flex;align-items:center;gap:10px;font:600 15px Inter;color:var(--blueInk);margin-bottom:10px}
+.kick::before{content:"";width:28px;height:3px;border-radius:3px;background:var(--blue)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px Inter;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
+.btn.primary{background:var(--blue);color:#fff;box-shadow:0 10px 24px -10px rgba(26,109,255,.8)}.btn.primary:hover{filter:brightness(1.1)}
+.btn.line{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
+.btn.light{background:#fff;color:var(--navy)}
+.btn svg{width:18px;height:18px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.lang button:focus-visible,nav a:focus-visible{outline:3px solid #7fb0ff;outline-offset:2px}
+/* nav */
+nav{position:sticky;top:0;z-index:9;background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;gap:22px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.brand svg{width:46px;height:40px}
+.brand b{display:block;font:800 24px "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.01em;line-height:1}
+.brand small{display:block;font:600 10px Inter;letter-spacing:.04em;opacity:.8;margin-top:3px}
+nav .links{display:flex;gap:6px;flex-wrap:wrap}
+nav .links a{text-decoration:none;font-weight:500;padding:8px 14px;border-radius:10px;color:#dbe6ff}
+nav .links a:hover,nav .links a.on{background:var(--blue);color:#fff}
+.lang{display:flex;border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:3px}
+.lang button{border:0;background:none;color:#c8d6f5;font:600 13px Inter;padding:6px 12px;border-radius:999px;cursor:pointer;min-height:32px}
+.lang button[aria-pressed=true]{background:#fff;color:var(--navy)}
+/* hero */
+.hero{background:radial-gradient(900px 500px at 78% 40%,#1c5fe0 0%,transparent 60%),linear-gradient(120deg,#061536 0%,#0a2560 55%,#0d3a99 100%);color:#fff;overflow:hidden;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center}
+
+.hero .lead{font-size:19px;color:#d4e0fb;margin-top:20px;max-width:560px}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.stats{display:flex;flex-wrap:wrap;gap:0;margin-top:36px}
+.stat{display:flex;align-items:center;gap:12px;padding:0 22px;border-left:1px solid rgba(255,255,255,.25)}
+.stat:first-child{padding-left:0;border-left:0}
+.stat svg{width:30px;height:30px;flex:none}
+.stat b{display:block;font:800 19px "Plus Jakarta Sans",Inter,sans-serif}.stat small{display:block;color:#c3d3f6;font-size:13px}
+.scene{position:relative;height:clamp(330px,40vw,470px)}
+.scene .tag{position:absolute;right:0;top:0;font:italic 700 clamp(20px,2.4vw,30px)/1.15 "Plus Jakarta Sans",Inter,sans-serif;transform:rotate(-6deg);text-align:right;color:#fff}
+.scene .tag::after{content:"";display:block;height:3px;width:70%;margin:8px 0 0 auto;background:#3d8bff;border-radius:3px}
+.laptop{position:absolute;left:2%;bottom:6%;width:74%}
+.phoneX{position:absolute;right:3%;bottom:8%;width:25%;aspect-ratio:9/18;background:#05070c;border-radius:26px;padding:7px;box-shadow:0 30px 50px -16px rgba(0,0,0,.7),inset 0 0 0 2px #2b3550;transform:rotate(4deg)}
+.phoneX .scr{width:100%;height:100%;border-radius:20px;background:radial-gradient(circle at 50% 35%,#163a86,#050b1d 70%);display:grid;place-items:center;align-content:center;gap:8px;color:#fff;font:800 14px "Plus Jakarta Sans",Inter,sans-serif}
+.phoneX svg{width:52%}
+.plant{position:absolute;bottom:4%;width:13%}
+@media(prefers-reduced-motion:no-preference){.laptop,.phoneX{animation:up .9s cubic-bezier(.2,.8,.2,1) both}.phoneX{animation-delay:.15s}@keyframes up{from{opacity:0;translate:0 30px}}.cursor{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}}
+/* services */
+.center{text-align:center}.center .kick{justify-content:center}
+.center p.sub{color:var(--soft);margin-top:10px}
+.svc{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:34px}
+.svc article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px;box-shadow:0 14px 30px -22px rgba(11,42,102,.45);display:flex;flex-direction:column;gap:10px}
+.ico{width:52px;height:52px;border-radius:50%;background:light-dark(#e6efff,#13306a);display:grid;place-items:center}
+.ico svg{width:28px;height:28px}
+.svc p{color:var(--soft);font-size:14px}
+/* portfolio */
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.head p{color:var(--soft);margin-top:6px}
+.port{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
+.pc{border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.pc .shot{height:200px;position:relative;background:linear-gradient(160deg,#dbe7ff,#b8cdf5)}
+.pc .shot svg{position:absolute;inset:0;width:100%;height:100%}
+.pc .pill{position:absolute;left:14px;bottom:14px;background:var(--blue);color:#fff;font:600 13px Inter;padding:4px 12px;border-radius:999px}
+.pc .txt{padding:16px 18px}.pc .txt p{color:var(--soft);font-size:14px;margin-top:6px}
+/* about + steps */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px;align-items:start}
+.about h2 span{color:var(--blueInk)}
+.about p{color:var(--soft);margin-top:14px}
+.gets{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
+.gets li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.gets svg{flex:none;width:22px;height:22px;margin-top:2px}
+.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.step .n{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 17px "Plus Jakarta Sans",Inter,sans-serif;margin-bottom:12px}
+.step p{color:var(--soft);font-size:15px;margin-top:6px}
+/* request */
+.req{background:linear-gradient(125deg,#0b2a66,#1a6dff);color:#fff}
+.req .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:start}
+.req .intro p{color:#dbe6ff;margin-top:12px}
+.req .contact{display:grid;gap:12px;margin-top:26px}
+.req .contact div{display:flex;gap:12px;align-items:center}
+.req .contact svg{width:22px;height:22px;flex:none}
+.req .contact a{color:#fff;font-weight:600;overflow-wrap:anywhere}
+form,.done{background:var(--card);color:var(--ink);border-radius:20px;padding:clamp(20px,3vw,30px);display:grid;gap:16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+label .opt{font-weight:400;color:var(--soft)}
+input,select,textarea{font:16px Inter;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
+textarea{min-height:110px;resize:vertical}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.err{color:#d6204f;font-size:14px;font-weight:500}
+.done h3{font-size:22px}.done p{color:var(--soft)}
+footer{background:var(--navy);color:#c8d6f5;padding:28px max(5vw,16px) 18px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:18px 30px;align-items:center}
+footer .flinks{display:flex;gap:18px;flex-wrap:wrap;margin-right:auto}
+footer .flinks a{text-decoration:none;color:#dbe6ff;font-size:14px}
+footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:18px;padding-top:14px;text-align:center;font-size:13px}
+@media(max-width:1100px){.svc{grid-template-columns:repeat(3,minmax(0,1fr))}.port{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.hero .wrap,.about,.req .wrap{grid-template-columns:minmax(0,1fr)}nav .links{display:none}.scene{height:340px}}
+@media(max-width:600px){.svc,.port,.steps,.row2{grid-template-columns:minmax(0,1fr)}.stat{padding:0 14px}.stat:last-child{display:none}nav .btn{display:none}.scene .tag{font-size:18px}.scene{height:270px}.laptop{width:78%;left:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gN" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d8bff"/><stop offset="1" stop-color="#1450d6"/></linearGradient>
+    <symbol id="logo" viewBox="0 0 46 40"><path d="M2 38 12 2h9l-10 36z" fill="url(#gN)"/><path d="M12 2h9l12 36h-9z" fill="#2d7bff" opacity=".85"/><path d="M25 38 35 2h9L34 38z" fill="url(#gN)"/></symbol>
+    <symbol id="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#1a6dff"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol>
+  </defs>
+</svg>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><svg><use href="#logo"/></svg><span><b>NexaStack</b><small data-t="tagline">SOFTWARE &amp; DIGITAL SOLUTIONS</small></span></a>
+  <div class="links"><a href="#top" class="on" data-t="nHome">Home</a><a href="#services" data-t="nSvc">Services</a><a href="#work" data-t="nWork">Our Work</a><a href="#about" data-t="nAbout">About</a><a href="#request" data-t="nContact">Contact</a></div>
+  <div class="lang" role="group" aria-label="Language"><button id="lEn" aria-pressed="true">EN</button><button id="lSo" aria-pressed="false">SO</button></div>
+  <a class="btn primary" href="#request"><svg viewBox="0 0 24 24" fill="#fff"><path d="M2 11 22 3l-7 19-3-8z"/></svg><span data-t="quote">Get a Quote</span></a>
+</div></nav>
+
+<header class="band hero" id="top"><div class="wrap">
+  <div>
+    <h1><span data-t="h1a">Technology. Designed.</span> <span style="color:#3d8bff" data-t="h1b">Delivered.</span></h1>
+    <p class="lead" data-t="lead">We build modern mobile apps, websites and reliable databases to help your business grow, in Somali and English.</p>
+    <div class="ctas">
+      <a class="btn primary" href="#request"><span data-t="start">Start your project</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn line" id="waTop" href="#"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 13.8c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg><span data-t="wa">WhatsApp us</span></a>
+    </div>
+    <div class="stats">
+      <div class="stat"><svg viewBox="0 0 24 24" fill="#fff"><rect x="6" y="2" width="12" height="20" rx="3"/><rect x="8" y="5" width="8" height="12" rx="1" fill="#1a6dff"/></svg><span><b data-t="st1">Android &amp; Web</b><small data-t="st1s">Apps and websites</small></span></div>
+      <div class="stat"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span><b>SO + EN</b><small data-t="st2s">Two languages</small></span></div>
+      <div class="stat"><svg viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span><b data-t="st3">Fast</b><small data-t="st3s">Delivery &amp; support</small></span></div>
+    </div>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <div class="tag" data-t="slogan">Build smarter.<br>Grow faster.</div>
+    <svg class="laptop" viewBox="0 0 520 330">
+      <defs><linearGradient id="scrG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1a3a"/><stop offset="1" stop-color="#081128"/></linearGradient></defs>
+      <rect x="56" y="10" width="408" height="262" rx="14" fill="#1b2233"/>
+      <rect x="68" y="22" width="384" height="236" rx="6" fill="url(#scrG)"/>
+      <rect x="68" y="22" width="70" height="236" fill="#0a1430"/>
+      <g fill="#33508f"><rect x="78" y="40" width="44" height="5" rx="2"/><rect x="78" y="54" width="36" height="5" rx="2"/><rect x="78" y="68" width="48" height="5" rx="2"/><rect x="78" y="82" width="30" height="5" rx="2"/><rect x="78" y="96" width="42" height="5" rx="2"/></g>
+      <g id="code"></g>
+      <path d="M20 272h480l-24 34H44z" fill="#2a3246"/><rect x="200" y="272" width="120" height="8" rx="4" fill="#151b29"/>
+      <ellipse cx="260" cy="316" rx="240" ry="10" fill="#000" opacity=".35"/>
+    </svg>
+    <div class="phoneX"><div class="scr"><svg viewBox="0 0 46 40"><use href="#logo"/></svg>NexaStack</div></div>
+    <svg class="plant" style="left:-2%" viewBox="0 0 80 120"><path d="M40 70C20 50 10 30 14 10c14 12 24 32 26 60zM40 70c18-22 30-38 28-58-14 14-24 34-28 58zM40 72C26 62 6 60 0 50c16-4 32 4 40 22z" fill="#2fa36b"/><path d="M40 72c10-12 26-18 40-14-8 12-24 18-40 14z" fill="#3fbf7f"/><path d="M22 72h36l-5 46H27z" fill="#e9eef7"/></svg>
+  </div>
+</div></header>
+
+<section class="band" id="services"><div class="wrap center">
+  <div class="kick" data-t="kSvc">Our Services</div>
+  <h2 data-t="svcH">Complete digital solutions</h2>
+  <p class="sub" data-t="svcP">From idea to launch, we build and look after your software.</p>
+  <div class="svc" id="svc" style="text-align:left"></div>
+</div></section>
+
+<section class="band" id="work" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><div class="kick" data-t="kWork">Our Portfolio</div><h2 data-t="workH">Projects we've built</h2><p data-t="workP">Real solutions for real businesses in Somalia.</p></div></div>
+  <div class="port" id="port"></div>
+</div></section>
+
+<section class="band" id="about" style="background:var(--card)"><div class="wrap about">
+  <div>
+    <div class="kick" data-t="kAbout">About NexaStack</div>
+    <h2 data-t="aboutH">Your trusted technology partner</h2>
+    <p data-t="aboutP">NexaStack is a software studio in Puntland, Somalia. We help people, schools and businesses do more with apps, websites and databases built for how they work, in Somali and English.</p>
+    <ul class="gets" id="gets"></ul>
+  </div>
+  <div>
+    <div class="kick" data-t="kHow">How it works</div>
+    <div class="steps" id="steps"></div>
+  </div>
+</div></section>
+
+<section class="band req" id="request"><div class="wrap">
+  <div class="intro">
+    <div class="kick" style="color:#cfe0ff" data-t="kReq">Ready to start?</div>
+    <h2 data-t="reqH">Let's build something great together!</h2>
+    <p data-t="reqP">Tell us about your idea. We will contact you on WhatsApp or by phone for a free consultation.</p>
+    <div class="contact">
+      <div><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><a id="waNum" href="#">+252 90 798 1480</a></div>
+      <div><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>abdiqanimuse124@gmail.com</span></div>
+      <div><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span data-t="loc">Puntland, Somalia</span></div>
+    </div>
+  </div>
+  <div>
+    <form id="f" novalidate>
+      <div class="row2">
+        <label><span data-t="fName">Your name</span><input id="name" autocomplete="name" maxlength="80"></label>
+        <label><span data-t="fPhone">Phone or WhatsApp</span><input id="phone" type="tel" autocomplete="tel" placeholder="+252 …" maxlength="25"></label>
+      </div>
+      <label><span data-t="fType">What do you need?</span>
+        <select id="type"><option value="Mobile app" data-t="o1">Mobile app</option><option value="Website" data-t="o2">Website</option><option value="Database / system" data-t="o3">Database or system</option><option value="School system" data-t="o4">School system</option><option value="Delivery app" data-t="o5">Delivery app</option><option value="Other" data-t="o6">Other</option></select></label>
+      <label><span data-t="fDesc">Describe your project</span><textarea id="desc" maxlength="2000" placeholder="What should people be able to do?"></textarea></label>
+      <div class="row2">
+        <label><span><span data-t="fBudget">Budget</span> <span class="opt" data-t="optional">(optional)</span></span>
+          <select id="budget"><option value="Not sure" data-t="ns">Not sure</option><option value="Under $300" data-t="b1">Under $300</option><option value="$300–$800">$300–$800</option><option value="$800–$2,000">$800–$2,000</option><option value="Above $2,000" data-t="b4">Above $2,000</option></select></label>
+        <label><span data-t="fWhen">When do you need it?</span>
+          <select id="when"><option value="Not sure" data-t="ns2">Not sure</option><option value="As soon as possible" data-t="t1">As soon as possible</option><option value="Within 1 month" data-t="t2">Within 1 month</option><option value="2–3 months" data-t="t3">2–3 months</option></select></label>
+      </div>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn primary" id="send" type="submit" data-t="send">Send request</button>
+    </form>
+    <div class="done" id="done" hidden>
+      <h3 id="doneH"></h3><p id="doneP"></p>
+      <p><a class="btn primary" id="waDone" href="#" data-t="waSend">Send on WhatsApp</a></p>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <a class="brand" href="#top" style="color:#fff"><svg><use href="#logo"/></svg><span><b>NexaStack</b><small data-t="tagline2">SOFTWARE &amp; DIGITAL SOLUTIONS</small></span></a>
+  <div class="flinks"><a href="#top" data-t="fHome">Home</a><a href="#services" data-t="fSvc">Services</a><a href="#work" data-t="fWork">Our Work</a><a href="#about" data-t="fAbout">About</a><a href="#request" data-t="fContact">Contact</a></div>
+  <span data-t="loc2">Puntland, Somalia</span>
+</div>
+<div class="copy">© 2026 NexaStack · <span data-t="copy">Technology. Designed. Delivered.</span></div></footer>
+
+<script>
+{
+const SB = 'https://ctyatncjbazwpnwmjfgf.supabase.co/rest/v1/app_requests';
+const KEY = 'sb_publishable_wYuO-W3s7jGF7du_CjGzuQ_ufYiJkp-';
+const WA = '252907981480';
+const $ = id => document.getElementById(id);
+const I = {
+  phone:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>',
+  web:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
+  db:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>',
+  ux:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2" fill="#1a6dff"/><circle cx="10" cy="7" r="1.2" fill="#1a6dff"/><circle cx="15" cy="7.5" r="1.2" fill="#1a6dff"/></svg>',
+  gear:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>',
+  cloud:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><path d="M7 18h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 18z"/></svg>'
+};
+const SVC = [['phone','s1h','Mobile app development','s1p','Android apps on Google Play'],['web','s2h','Web development','s2p','Business websites and web apps'],
+  ['db','s3h','Database systems','s3p','Secure and reliable data'],['ux','s4h','UI/UX design','s4p','Beautiful, easy screens'],
+  ['gear','s5h','Business software','s5p','School, inventory and delivery systems'],['cloud','s6h','IT &amp; cloud services','s6p','Setup, hosting and support']];
+$('svc').innerHTML = SVC.map(s => `<article><div class="ico">${I[s[0]]}</div><h3 data-t="${s[1]}">${s[2]}</h3><p data-t="${s[3]}">${s[4]}</p></article>`).join('');
+const SHOT = {
+  house:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#cfe0ff"/><g transform="translate(95 14)"><rect width="110" height="190" rx="16" fill="#0b1630"/><rect x="6" y="8" width="98" height="176" rx="11" fill="#f4f7fd"/><rect x="6" y="8" width="98" height="40" rx="11" fill="#0b2a66"/><rect x="14" y="30" width="80" height="10" rx="5" fill="#2d4d8f"/><rect x="14" y="56" width="82" height="50" rx="8" fill="#9cc0ff"/><path d="M30 96l25-24 25 24z" fill="#fff"/><rect x="40" y="86" width="30" height="20" fill="#fff"/><rect x="14" y="112" width="50" height="6" rx="3" fill="#0b1630"/><rect x="72" y="112" width="24" height="6" rx="3" fill="#1a6dff"/><rect x="14" y="126" width="82" height="44" rx="8" fill="#b8d0ff"/></g></svg>',
+  moto:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#d7e6ff"/><g stroke="#fff" stroke-width="12"><path d="M0 60h300M0 140h300M80 0v200M210 0v200"/></g><path d="M40 170V140h170V40" stroke="#1a6dff" stroke-width="5" fill="none" stroke-dasharray="3 10" stroke-linecap="round"/><circle cx="80" cy="140" r="15" fill="#0b2a66"/><path d="M72 142h16M75 136l5 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="210" cy="40" r="11" fill="#1a6dff"/><circle cx="210" cy="40" r="4" fill="#fff"/></svg>',
+  school:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#cfe0ff"/><rect x="30" y="22" width="240" height="160" rx="10" fill="#fff"/><rect x="30" y="22" width="58" height="160" rx="10" fill="#0b2a66"/><g fill="#3f63a8"><rect x="40" y="40" width="38" height="6" rx="3"/><rect x="40" y="56" width="30" height="6" rx="3"/><rect x="40" y="72" width="34" height="6" rx="3"/></g><g fill="#e6efff"><rect x="100" y="36" width="156" height="18" rx="4"/><rect x="100" y="62" width="156" height="14" rx="4"/><rect x="100" y="82" width="156" height="14" rx="4"/><rect x="100" y="102" width="156" height="14" rx="4"/></g><g fill="#1a6dff"><rect x="224" y="65" width="26" height="8" rx="4"/><rect x="224" y="85" width="20" height="8" rx="4"/><rect x="224" y="105" width="24" height="8" rx="4"/></g><rect x="100" y="128" width="70" height="40" rx="6" fill="#e6efff"/><rect x="180" y="128" width="76" height="40" rx="6" fill="#e6efff"/></svg>',
+  dash:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#d7e6ff"/><rect x="26" y="20" width="248" height="164" rx="10" fill="#fff"/><circle cx="80" cy="80" r="30" fill="none" stroke="#e6efff" stroke-width="12"/><circle cx="80" cy="80" r="30" fill="none" stroke="#1a6dff" stroke-width="12" stroke-dasharray="130 200" transform="rotate(-90 80 80)"/><g fill="#1a6dff"><rect x="140" y="90" width="16" height="30"/><rect x="164" y="70" width="16" height="50"/><rect x="188" y="56" width="16" height="64"/><rect x="212" y="80" width="16" height="40"/><rect x="236" y="46" width="16" height="74"/></g><g fill="#e6efff"><rect x="44" y="134" width="210" height="10" rx="5"/><rect x="44" y="152" width="160" height="10" rx="5"/></g></svg>'
+};
+const PORT = [['house','p1t','Mobile app','GuriPlus','p1','House rent app: search by city and price, photos, map, chat with the broker.'],
+  ['moto','p2t','Mobile app','Dalab Delivery','p2','Delivery app for shops and markets, with moto riders to the door.'],
+  ['school','p3t','Web app','School Management','p3','Attendance, marks and student reports for teachers.'],
+  ['dash','p4t','Dashboard','Results Dashboard','p4','School-wide marks and class results, shared with teachers.']];
+$('port').innerHTML = PORT.map(p => `<article class="pc"><div class="shot">${SHOT[p[0]]}<span class="pill" data-t="${p[1]}">${p[2]}</span></div><div class="txt"><h3>${p[3]}</h3><p data-t="${p[4]}">${p[5]}</p></div></article>`).join('');
+const GETS = [['g1','Apps on Google Play'],['g2','Somali and English inside the app'],['g3','Your own admin to add and edit content'],['g4','Maps, photos, chat and notifications'],['g5','Hosting and monthly support']];
+$('gets').innerHTML = GETS.map(g => `<li><svg><use href="#chk"/></svg><span data-t="${g[0]}">${g[1]}</span></li>`).join('');
+const STEPS = [['t1h','Tell us your idea','t1p','Fill in the form or send a WhatsApp message.'],['t2h','We agree','t2p','Features, price and time in a simple agreement.'],
+  ['t3h','We build, you test','t3p','Try the app on your own phone while we build it.'],['t4h','Launch and support','t4p','Published, with fixes and updates every month.']];
+$('steps').innerHTML = STEPS.map((s, i) => `<div class="step"><div class="n">${i + 1}</div><h3 data-t="${s[0]}">${s[1]}</h3><p data-t="${s[2]}">${s[3]}</p></div>`).join('');
+// laptop code lines
+const cols = ['#5d9bff', '#7ee0c3', '#f7c56b', '#c7a6ff', '#8fa8d8'];
+let g = '', y = 40;
+for (let i = 0; i < 17; i++) { let x = 150 + (i % 4 === 0 ? 0 : i % 3 === 0 ? 30 : 15); const n = 2 + (i * 7) % 4;
+  for (let j = 0; j < n; j++) { const w = 18 + (i * 13 + j * 29) % 60; g += `<rect x="${x}" y="${y}" width="${w}" height="5" rx="2" fill="${cols[(i + j) % 5]}"/>`; x += w + 8; if (x > 430) break; }
+  y += 12; }
+g += `<rect class="cursor" x="150" y="${y}" width="3" height="9" fill="#fff"/>`;
+document.getElementById('code').innerHTML = g;
+// language
+const SO = {
+  tagline:'SOFTWARE IYO XALAL DIJITAAL', tagline2:'SOFTWARE IYO XALAL DIJITAAL', nHome:'Bogga hore', nSvc:'Adeegyada', nWork:'Shaqooyinka', nAbout:'Nagu saabsan', nContact:'Xiriir', quote:'Codso qiime',
+  h1a:'Tiknoolajiyad. La naqshadeeyay.', h1b:'La keenay.', lead:'Waxaan dhisnaa app-yo casri ah, websites iyo database-yo la isku halleyn karo si ganacsigaagu u koro, Af-Soomaali iyo Ingiriisi.',
+  start:'Bilow mashruucaaga', wa:'WhatsApp noogu soo qor', st1:'Android & Web', st1s:'App-yo iyo websites', st2s:'Laba luqadood', st3:'Degdeg', st3s:'Keenis iyo taageero', slogan:'Si caqli leh u dhis.<br>Si dhakhso ah u kor.',
+  kSvc:'Adeegyadayada', svcH:'Xalal dijitaal oo dhammaystiran', svcP:'Fikradda ilaa bilaabidda, waan dhisnaa waana daryeelnaa software-kaaga.',
+  s1h:'Dhisidda app-yada', s1p:'App-yo Android ah oo ku jira Google Play', s2h:'Dhisidda websites', s2p:'Websites ganacsi iyo web app-yo', s3h:'Nidaamyada database', s3p:'Xog ammaan ah oo la isku halleyn karo', s4h:'Naqshadda UI/UX', s4p:'Shaashado qurux badan oo fudud', s5h:'Software ganacsi', s5p:'Nidaamyada dugsiga, bakhaarka iyo gaarsiinta', s6h:'IT iyo adeegyada cloud', s6p:'Dejin, martigelin iyo taageero',
+  kWork:'Shaqooyinkayaga', workH:'Mashaariicda aan dhisnay', workP:'Xalal dhab ah oo loogu talagalay ganacsiyada Soomaaliya.', p1t:'App mobile', p2t:'App mobile', p3t:'Web app', p4t:'Dashboard',
+  p1:'App kirada guryaha: ku raadi magaalo iyo qiime, sawirro, khariidad, la sheekayso dulaalka.', p2:'App gaarsiin oo dukaamada iyo suuqyada ah, mooto ayaa albaabka u keenta.', p3:'Xaadiriska, buundooyinka iyo warbixinnada ardayda ee macallimiinta.', p4:'Natiijooyinka dugsiga oo dhan, oo la wadaago macallimiinta.',
+  kAbout:'Ku saabsan NexaStack', aboutH:'Lammaanahaaga tiknoolajiyadda ee la isku halleyn karo', aboutP:'NexaStack waa istuudiyo software oo ku yaal Puntland, Soomaaliya. Waxaan dadka, dugsiyada iyo ganacsiyada ka caawinaa app-yo, websites iyo database-yo loogu talagalay habka ay u shaqeeyaan, Af-Soomaali iyo Ingiriisi.',
+  g1:'App-yo ku jira Google Play', g2:'Af-Soomaali iyo Ingiriisi gudaha app-ka', g3:'Maamul kuu gaar ah oo aad wax ku darto oo aad wax ka beddesho', g4:'Khariidad, sawirro, wada-sheekeysi iyo ogeysiisyo', g5:'Martigelin iyo taageero bille ah',
+  kHow:'Sida ay u shaqeyso', t1h:'Fikraddaada noo sheeg', t1p:'Buuxi foomka ama WhatsApp noogu soo dir.', t2h:'Waan isku raacnaa', t2p:'Waxyaabaha, qiimaha iyo waqtiga oo heshiis fudud ku qoran.', t3h:'Annagu waan dhisaynaa, adiguna waad tijaabinaysaa', t3p:'App-ka ku tijaabi taleefankaaga inta aan dhisayno.', t4h:'Bilaabid iyo taageero', t4p:'Waa la soo saaray, bil kasta waa la hagaajiyaa lana cusboonaysiiyaa.',
+  kReq:'Diyaar ma u tahay?', reqH:'Aan wax weyn wada dhisno!', reqP:'Fikraddaada nooga warran. Waxaan kula soo xiriiri doonnaa WhatsApp ama taleefan, la-tashi bilaash ah.', loc:'Puntland, Soomaaliya', loc2:'Puntland, Soomaaliya',
+  fName:'Magacaaga', fPhone:'Taleefan ama WhatsApp', fType:'Maxaad u baahan tahay?', o1:'App mobile', o2:'Website', o3:'Database ama nidaam', o4:'Nidaam dugsi', o5:'App gaarsiin', o6:'Kale',
+  fDesc:'Sharax mashruucaaga', fBudget:'Miisaaniyadda', optional:'(ikhtiyaari)', ns:'Ma hubo', ns2:'Ma hubo', b1:'Ka yar $300', b4:'Ka badan $2,000', fWhen:'Goorma ayaad u baahan tahay?', t1:'Sida ugu dhakhsaha badan', t2:'Hal bil gudaheed', t3:'2–3 bilood',
+  send:'Dir codsiga', waSend:'Ku dir WhatsApp', fHome:'Bogga hore', fSvc:'Adeegyada', fWork:'Shaqooyinka', fAbout:'Nagu saabsan', fContact:'Xiriir', copy:'Tiknoolajiyad. La naqshadeeyay. La keenay.'
+};
+const HTMLKEYS = new Set(['slogan']);
+const MSG = {
+  en:{name:'Please enter your name.', phone:'Please enter a valid phone number.', desc:'Please describe your project.', sending:'Sending…', ph:'What should people be able to do?',
+      okH:'Thank you! Your request was sent.', okP:'We will contact you soon. You can also send it on WhatsApp to reach us faster.',
+      failH:'Your request could not be sent from here.', failP:'Please send it on WhatsApp instead. Your details are already written in the message.', hello:'Hello NexaStack, I would like to start a project.'},
+  so:{name:'Fadlan geli magacaaga.', phone:'Fadlan geli lambar taleefan oo sax ah.', desc:'Fadlan sharax mashruucaaga.', sending:'Waa la dirayaa…', ph:'Maxay dadku ku samayn karaan?',
+      okH:'Mahadsanid! Codsigaaga waa la diray.', okP:'Dhawaan ayaan kula soo xiriiri doonnaa. Waxaad sidoo kale WhatsApp ugu diri kartaa si aad noogu dhakhso.',
+      failH:'Codsiga halkan lagama diri karo.', failP:'Fadlan WhatsApp ku dir. Faahfaahintaadu horey ayay fariinta ugu qoran tahay.', hello:'Asc NexaStack, waxaan rabaa inaan bilaabo mashruuc.'}
+};
+const EN = {};
+document.querySelectorAll('[data-t]').forEach(el => { EN[el.dataset.t] = HTMLKEYS.has(el.dataset.t) ? el.innerHTML : el.textContent; });
+let lang = 'en';
+const waLink = t => 'https://wa.me/' + WA + (t ? '?text=' + encodeURIComponent(t) : '');
+function setLang(l) {
+  lang = l; document.documentElement.lang = l;
+  document.querySelectorAll('[data-t]').forEach(el => { const k = el.dataset.t, v = l === 'so' && SO[k] ? SO[k] : EN[k]; if (HTMLKEYS.has(k)) el.innerHTML = v; else el.textContent = v; });
+  $('desc').placeholder = MSG[l].ph;
+  $('lEn').setAttribute('aria-pressed', l === 'en'); $('lSo').setAttribute('aria-pressed', l === 'so');
+  $('waTop').href = waLink(MSG[l].hello); $('waNum').href = waLink(MSG[l].hello);
+  try { localStorage.setItem('lang', l); } catch (e) {}
+}
+$('lEn').onclick = () => setLang('en'); $('lSo').onclick = () => setLang('so');
+setLang('en');
+try { if (localStorage.getItem('lang') === 'so') setLang('so'); } catch (e) {}
+// active nav link
+const links = [...document.querySelectorAll('nav .links a')];
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+['top', 'services', 'work', 'about', 'request'].forEach(id => io.observe($(id)));
+function summary(d) {
+  return 'New request (NexaStack)\nName: ' + d.name + '\nPhone: ' + d.phone + '\nType: ' + d.app_type + '\nBudget: ' + d.budget + '\nWhen: ' + d.timeline + '\n\n' + d.description;
+}
+$('f').addEventListener('submit', async ev => {
+  ev.preventDefault();
+  const m = MSG[lang], err = $('err');
+  const d = { name: $('name').value.trim(), phone: $('phone').value.trim(), app_type: $('type').value, description: $('desc').value.trim(), budget: $('budget').value, timeline: $('when').value };
+  err.textContent = '';
+  if (d.name.length < 2) { err.textContent = m.name; $('name').focus(); return; }
+  if (d.phone.replace(/[^0-9]/g, '').length < 7) { err.textContent = m.phone; $('phone').focus(); return; }
+  if (d.description.length < 5) { err.textContent = m.desc; $('desc').focus(); return; }
+  const btn = $('send'); btn.disabled = true; btn.textContent = m.sending;
+  let ok = false;
+  try { const r = await fetch(SB, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify(d) }); ok = r.ok; } catch (e) { ok = false; }
+  $('f').hidden = true; $('done').hidden = false;
+  $('doneH').textContent = ok ? m.okH : m.failH; $('doneP').textContent = ok ? m.okP : m.failP;
+  $('waDone').href = waLink(summary(d));
+  $('done').scrollIntoView({ behavior: 'smooth', block: 'center' });
+});
+['name', 'phone', 'desc'].forEach(id => $(id).addEventListener('input', () => { $('err').textContent = ''; }));
+}
+</script>
+</body>
+</html>
