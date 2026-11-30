@@ -38,7 +38,7 @@ p{margin:0}a{color:inherit}
 nav{position:sticky;top:0;z-index:9;background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
 nav .wrap{display:flex;align-items:center;gap:22px;padding:12px max(5vw,16px);flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.brand svg{width:46px;height:40px}
+.brand img{width:54px;height:30px;object-fit:contain}.brand b i{font-style:normal;color:#29a3ff}
 .brand b{display:block;font:800 24px "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.01em;line-height:1}
 .brand small{display:block;font:600 10px Inter;letter-spacing:.04em;opacity:.8;margin-top:3px}
 nav .links{display:flex;gap:6px;flex-wrap:wrap}
@@ -58,19 +58,14 @@ nav .links a:hover,nav .links a.on{background:var(--blue);color:#fff}
 .stat:first-child{padding-left:0;border-left:0}
 .stat svg{width:30px;height:30px;flex:none}
 .stat b{display:block;font:800 19px "Plus Jakarta Sans",Inter,sans-serif}.stat small{display:block;color:#c3d3f6;font-size:13px}
-.scene{position:relative;height:clamp(330px,40vw,470px)}
-.scene .tag{position:absolute;right:0;top:0;font:italic 700 clamp(20px,2.4vw,30px)/1.15 "Plus Jakarta Sans",Inter,sans-serif;transform:rotate(-6deg);text-align:right;color:#fff}
-.scene .tag::after{content:"";display:block;height:3px;width:70%;margin:8px 0 0 auto;background:#3d8bff;border-radius:3px}
-.laptop{position:absolute;left:2%;bottom:6%;width:74%}
-.phoneX{position:absolute;right:3%;bottom:8%;width:25%;aspect-ratio:9/18;background:#05070c;border-radius:26px;padding:7px;box-shadow:0 30px 50px -16px rgba(0,0,0,.7),inset 0 0 0 2px #2b3550;transform:rotate(4deg)}
-.phoneX .scr{width:100%;height:100%;border-radius:20px;background:radial-gradient(circle at 50% 35%,#163a86,#050b1d 70%);display:grid;place-items:center;align-content:center;gap:8px;color:#fff;font:800 14px "Plus Jakarta Sans",Inter,sans-serif}
-.phoneX svg{width:52%}
-.plant{position:absolute;bottom:4%;width:13%}
-@media(prefers-reduced-motion:no-preference){.laptop,.phoneX{animation:up .9s cubic-bezier(.2,.8,.2,1) both}.phoneX{animation-delay:.15s}@keyframes up{from{opacity:0;translate:0 30px}}.cursor{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}}
+.heroPic{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);border:1px solid rgba(255,255,255,.15)}.heroPic img{display:block;width:100%;height:clamp(300px,34vw,440px);object-fit:cover;object-position:62% 50%}.heroPic .tag{text-shadow:0 2px 12px rgba(0,0,0,.6);position:absolute;right:18px;top:18px}
+.heroPic .tag{font:italic 700 clamp(20px,2.4vw,30px)/1.15 "Plus Jakarta Sans",Inter,sans-serif;transform:rotate(-6deg);text-align:right;color:#fff}
+.heroPic .tag::after{content:"";display:block;height:3px;width:70%;margin:8px 0 0 auto;background:#3d8bff;border-radius:3px}
+@media(prefers-reduced-motion:no-preference){.heroPic{animation:up .9s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;translate:0 30px}}}
 /* services */
 .center{text-align:center}.center .kick{justify-content:center}
 .center p.sub{color:var(--soft);margin-top:10px}
-.svc{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:34px}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}.svc .big{padding:0;overflow:hidden}.svc .big img{display:block;width:100%;height:190px;object-fit:cover}.svc .big .ico,.svc .big h3,.svc .big p{margin-inline:18px}.svc .big .ico{margin-top:-26px;position:relative;box-shadow:0 6px 16px -6px rgba(11,42,102,.5);background:var(--card)}.svc .big p{margin-bottom:20px}
 .svc article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px;box-shadow:0 14px 30px -22px rgba(11,42,102,.45);display:flex;flex-direction:column;gap:10px}
 .ico{width:52px;height:52px;border-radius:50%;background:light-dark(#e6efff,#13306a);display:grid;place-items:center}
 .ico svg{width:28px;height:28px}
@@ -81,11 +76,12 @@ nav .links a:hover,nav .links a.on{background:var(--blue);color:#fff}
 .port{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
 .pc{border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
 .pc .shot{height:200px;position:relative;background:linear-gradient(160deg,#dbe7ff,#b8cdf5)}
-.pc .shot svg{position:absolute;inset:0;width:100%;height:100%}
+.pc .shot svg,.pc .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .pc .pill{position:absolute;left:14px;bottom:14px;background:var(--blue);color:#fff;font:600 13px Inter;padding:4px 12px;border-radius:999px}
 .pc .txt{padding:16px 18px}.pc .txt p{color:var(--soft);font-size:14px;margin-top:6px}
 /* about + steps */
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:44px;align-items:start}
+.techRow{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}.techRow>img{width:100%;border-radius:18px;border:1px solid var(--line)}.techRow p{color:var(--soft);margin-top:12px}.benefits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}.benefits div{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font-weight:600}.benefits .ico{width:42px;height:42px;flex:none}.benefits .ico svg{width:22px;height:22px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 44px;align-items:center}.about>div:last-child{grid-column:1/-1}.teamImg{width:100%;border-radius:18px;object-fit:cover;aspect-ratio:12/7}.about .steps{grid-template-columns:repeat(4,minmax(0,1fr))}
 .about h2 span{color:var(--blueInk)}
 .about p{color:var(--soft);margin-top:14px}
 .gets{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
@@ -115,10 +111,10 @@ footer{background:var(--navy);color:#c8d6f5;padding:28px max(5vw,16px) 18px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:18px 30px;align-items:center}
 footer .flinks{display:flex;gap:18px;flex-wrap:wrap;margin-right:auto}
 footer .flinks a{text-decoration:none;color:#dbe6ff;font-size:14px}
-footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:18px;padding-top:14px;text-align:center;font-size:13px}
-@media(max-width:1100px){.svc{grid-template-columns:repeat(3,minmax(0,1fr))}.port{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:900px){.hero .wrap,.about,.req .wrap{grid-template-columns:minmax(0,1fr)}nav .links{display:none}.scene{height:340px}}
-@media(max-width:600px){.svc,.port,.steps,.row2{grid-template-columns:minmax(0,1fr)}.stat{padding:0 14px}.stat:last-child{display:none}nav .btn{display:none}.scene .tag{font-size:18px}.scene{height:270px}.laptop{width:78%;left:0}}
+footer .fban{width:100%;max-width:760px;margin:0 auto 26px;display:block;border-radius:14px;border:1px solid rgba(255,255,255,.12)}footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:18px;padding-top:14px;text-align:center;font-size:13px}
+@media(max-width:1100px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.port{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.hero .wrap,.about,.req .wrap,.techRow{grid-template-columns:minmax(0,1fr)}.about .steps{grid-template-columns:repeat(2,minmax(0,1fr))}nav .links{display:none}}
+@media(max-width:600px){.svc,.port,.steps,.row2,.benefits,.about .steps{grid-template-columns:minmax(0,1fr)}.stat{padding:0 14px}.stat:last-child{display:none}nav .btn{display:none}.heroPic .tag{font-size:18px}.heroPic img{height:260px;object-position:85% 50%}}
 </style>
 </head>
 <body>
@@ -131,7 +127,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:18px;padding-
 </svg>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><svg><use href="#logo"/></svg><span><b>NexaStack</b><small data-t="tagline">SOFTWARE &amp; DIGITAL SOLUTIONS</small></span></a>
+  <a class="brand" href="#top"><img src="images/logo-n.png" alt="" width="54" height="30"><span><b>Nexa<i>Stack</i></b><small data-t="tagline">SOFTWARE &amp; DIGITAL SOLUTIONS</small></span></a>
   <div class="links"><a href="#top" class="on" data-t="nHome">Home</a><a href="#services" data-t="nSvc">Services</a><a href="#work" data-t="nWork">Our Work</a><a href="#about" data-t="nAbout">About</a><a href="#request" data-t="nContact">Contact</a></div>
   <div class="lang" role="group" aria-label="Language"><button id="lEn" aria-pressed="true">EN</button><button id="lSo" aria-pressed="false">SO</button></div>
   <a class="btn primary" href="#request"><svg viewBox="0 0 24 24" fill="#fff"><path d="M2 11 22 3l-7 19-3-8z"/></svg><span data-t="quote">Get a Quote</span></a>
@@ -151,21 +147,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:18px;padding-
       <div class="stat"><svg viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span><b data-t="st3">Fast</b><small data-t="st3s">Delivery &amp; support</small></span></div>
     </div>
   </div>
-  <div class="scene" aria-hidden="true">
-    <div class="tag" data-t="slogan">Build smarter.<br>Grow faster.</div>
-    <svg class="laptop" viewBox="0 0 520 330">
-      <defs><linearGradient id="scrG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1a3a"/><stop offset="1" stop-color="#081128"/></linearGradient></defs>
-      <rect x="56" y="10" width="408" height="262" rx="14" fill="#1b2233"/>
-      <rect x="68" y="22" width="384" height="236" rx="6" fill="url(#scrG)"/>
-      <rect x="68" y="22" width="70" height="236" fill="#0a1430"/>
-      <g fill="#33508f"><rect x="78" y="40" width="44" height="5" rx="2"/><rect x="78" y="54" width="36" height="5" rx="2"/><rect x="78" y="68" width="48" height="5" rx="2"/><rect x="78" y="82" width="30" height="5" rx="2"/><rect x="78" y="96" width="42" height="5" rx="2"/></g>
-      <g id="code"></g>
-      <path d="M20 272h480l-24 34H44z" fill="#2a3246"/><rect x="200" y="272" width="120" height="8" rx="4" fill="#151b29"/>
-      <ellipse cx="260" cy="316" rx="240" ry="10" fill="#000" opacity=".35"/>
-    </svg>
-    <div class="phoneX"><div class="scr"><svg viewBox="0 0 46 40"><use href="#logo"/></svg>NexaStack</div></div>
-    <svg class="plant" style="left:-2%" viewBox="0 0 80 120"><path d="M40 70C20 50 10 30 14 10c14 12 24 32 26 60zM40 70c18-22 30-38 28-58-14 14-24 34-28 58zM40 72C26 62 6 60 0 50c16-4 32 4 40 22z" fill="#2fa36b"/><path d="M40 72c10-12 26-18 40-14-8 12-24 18-40 14z" fill="#3fbf7f"/><path d="M22 72h36l-5 46H27z" fill="#e9eef7"/></svg>
-  </div>
+  <div class="heroPic"><img src="images/hero-workspace.jpg" alt="Laptop with code and the NexaStack app on a phone" width="1056" height="324"><div class="tag" data-t="slogan">Build smarter.<br>Grow faster.</div></div>
 </div></header>
 
 <section class="band" id="services"><div class="wrap center">
@@ -180,6 +162,12 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:18px;padding-
   <div class="port" id="port"></div>
 </div></section>
 
+<section class="band" id="tech" style="padding-top:0"><div class="wrap techRow">
+  <div><div class="kick" data-t="kTech">Technologies</div><h2 data-t="techH">Modern tools we build with</h2><p data-t="techP">React, Expo and JavaScript for apps and websites. Python, Firebase, Supabase and PostgreSQL for data. GitHub and Linux servers to deliver and run them.</p>
+  <div class="benefits" id="ben"></div></div>
+  <img src="images/technology-icons.jpg" alt="Logos of React, Expo, JavaScript, Python, Firebase, PostgreSQL, GitHub, VS Code and Linux" loading="lazy">
+</div></section>
+
 <section class="band" id="about" style="background:var(--card)"><div class="wrap about">
   <div>
     <div class="kick" data-t="kAbout">About NexaStack</div>
@@ -187,6 +175,7 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:18px;padding-
     <p data-t="aboutP">NexaStack is a software studio in Puntland, Somalia. We help people, schools and businesses do more with apps, websites and databases built for how they work, in Somali and English.</p>
     <ul class="gets" id="gets"></ul>
   </div>
+  <img class="teamImg" src="images/developer-team.jpg" alt="Developers working together at a laptop" loading="lazy">
   <div>
     <div class="kick" data-t="kHow">How it works</div>
     <div class="steps" id="steps"></div>
@@ -229,8 +218,8 @@ footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:18px;padding-
   </div>
 </div></section>
 
-<footer><div class="wrap">
-  <a class="brand" href="#top" style="color:#fff"><svg><use href="#logo"/></svg><span><b>NexaStack</b><small data-t="tagline2">SOFTWARE &amp; DIGITAL SOLUTIONS</small></span></a>
+<footer><div class="wrap"><img class="fban" src="images/brand-footer-banner.jpg" alt="NexaStack. Build smarter. Grow faster." loading="lazy"></div><div class="wrap">
+  <a class="brand" href="#top" style="color:#fff"><img src="images/logo-n.png" alt="" width="54" height="30"><span><b>Nexa<i>Stack</i></b><small data-t="tagline2">SOFTWARE &amp; DIGITAL SOLUTIONS</small></span></a>
   <div class="flinks"><a href="#top" data-t="fHome">Home</a><a href="#services" data-t="fSvc">Services</a><a href="#work" data-t="fWork">Our Work</a><a href="#about" data-t="fAbout">About</a><a href="#request" data-t="fContact">Contact</a></div>
   <span data-t="loc2">Puntland, Somalia</span>
 </div>
@@ -253,31 +242,27 @@ const I = {
 const SVC = [['phone','s1h','Mobile app development','s1p','Android apps on Google Play'],['web','s2h','Web development','s2p','Business websites and web apps'],
   ['db','s3h','Database systems','s3p','Secure and reliable data'],['ux','s4h','UI/UX design','s4p','Beautiful, easy screens'],
   ['gear','s5h','Business software','s5p','School, inventory and delivery systems'],['cloud','s6h','IT &amp; cloud services','s6p','Setup, hosting and support']];
-$('svc').innerHTML = SVC.map(s => `<article><div class="ico">${I[s[0]]}</div><h3 data-t="${s[1]}">${s[2]}</h3><p data-t="${s[3]}">${s[4]}</p></article>`).join('');
+const BIG = {phone:'mobile-app-branding', web:'website-laptop-preview', db:'server-room'};
+$('svc').innerHTML = SVC.map(s => BIG[s[0]] ? `<article class="big"><img src="images/${BIG[s[0]]}.jpg" alt="" loading="lazy"><div class="ico">${I[s[0]]}</div><h3 data-t="${s[1]}">${s[2]}</h3><p data-t="${s[3]}">${s[4]}</p></article>` : `<article><div class="ico">${I[s[0]]}</div><h3 data-t="${s[1]}">${s[2]}</h3><p data-t="${s[3]}">${s[4]}</p></article>`).join('');
 const SHOT = {
   house:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#cfe0ff"/><g transform="translate(95 14)"><rect width="110" height="190" rx="16" fill="#0b1630"/><rect x="6" y="8" width="98" height="176" rx="11" fill="#f4f7fd"/><rect x="6" y="8" width="98" height="40" rx="11" fill="#0b2a66"/><rect x="14" y="30" width="80" height="10" rx="5" fill="#2d4d8f"/><rect x="14" y="56" width="82" height="50" rx="8" fill="#9cc0ff"/><path d="M30 96l25-24 25 24z" fill="#fff"/><rect x="40" y="86" width="30" height="20" fill="#fff"/><rect x="14" y="112" width="50" height="6" rx="3" fill="#0b1630"/><rect x="72" y="112" width="24" height="6" rx="3" fill="#1a6dff"/><rect x="14" y="126" width="82" height="44" rx="8" fill="#b8d0ff"/></g></svg>',
   moto:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#d7e6ff"/><g stroke="#fff" stroke-width="12"><path d="M0 60h300M0 140h300M80 0v200M210 0v200"/></g><path d="M40 170V140h170V40" stroke="#1a6dff" stroke-width="5" fill="none" stroke-dasharray="3 10" stroke-linecap="round"/><circle cx="80" cy="140" r="15" fill="#0b2a66"/><path d="M72 142h16M75 136l5 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="210" cy="40" r="11" fill="#1a6dff"/><circle cx="210" cy="40" r="4" fill="#fff"/></svg>',
   school:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#cfe0ff"/><rect x="30" y="22" width="240" height="160" rx="10" fill="#fff"/><rect x="30" y="22" width="58" height="160" rx="10" fill="#0b2a66"/><g fill="#3f63a8"><rect x="40" y="40" width="38" height="6" rx="3"/><rect x="40" y="56" width="30" height="6" rx="3"/><rect x="40" y="72" width="34" height="6" rx="3"/></g><g fill="#e6efff"><rect x="100" y="36" width="156" height="18" rx="4"/><rect x="100" y="62" width="156" height="14" rx="4"/><rect x="100" y="82" width="156" height="14" rx="4"/><rect x="100" y="102" width="156" height="14" rx="4"/></g><g fill="#1a6dff"><rect x="224" y="65" width="26" height="8" rx="4"/><rect x="224" y="85" width="20" height="8" rx="4"/><rect x="224" y="105" width="24" height="8" rx="4"/></g><rect x="100" y="128" width="70" height="40" rx="6" fill="#e6efff"/><rect x="180" y="128" width="76" height="40" rx="6" fill="#e6efff"/></svg>',
   dash:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#d7e6ff"/><rect x="26" y="20" width="248" height="164" rx="10" fill="#fff"/><circle cx="80" cy="80" r="30" fill="none" stroke="#e6efff" stroke-width="12"/><circle cx="80" cy="80" r="30" fill="none" stroke="#1a6dff" stroke-width="12" stroke-dasharray="130 200" transform="rotate(-90 80 80)"/><g fill="#1a6dff"><rect x="140" y="90" width="16" height="30"/><rect x="164" y="70" width="16" height="50"/><rect x="188" y="56" width="16" height="64"/><rect x="212" y="80" width="16" height="40"/><rect x="236" y="46" width="16" height="74"/></g><g fill="#e6efff"><rect x="44" y="134" width="210" height="10" rx="5"/><rect x="44" y="152" width="160" height="10" rx="5"/></g></svg>'
 };
+const PIMG = {school:'school-dashboard', moto:'delivery-app', shop:'ecommerce-website'};
 const PORT = [['house','p1t','Mobile app','GuriPlus','p1','House rent app: search by city and price, photos, map, chat with the broker.'],
   ['moto','p2t','Mobile app','Dalab Delivery','p2','Delivery app for shops and markets, with moto riders to the door.'],
   ['school','p3t','Web app','School Management','p3','Attendance, marks and student reports for teachers.'],
-  ['dash','p4t','Dashboard','Results Dashboard','p4','School-wide marks and class results, shared with teachers.']];
-$('port').innerHTML = PORT.map(p => `<article class="pc"><div class="shot">${SHOT[p[0]]}<span class="pill" data-t="${p[1]}">${p[2]}</span></div><div class="txt"><h3>${p[3]}</h3><p data-t="${p[4]}">${p[5]}</p></div></article>`).join('');
+  ['shop','p4t','Website design','Online shop','p4','A sample design for shops that want to sell online.']];
+$('port').innerHTML = PORT.map(p => `<article class="pc"><div class="shot">${PIMG[p[0]] ? `<img src="images/${PIMG[p[0]]}.jpg" alt="" loading="lazy">` : SHOT[p[0]]}<span class="pill" data-t="${p[1]}">${p[2]}</span></div><div class="txt"><h3>${p[3]}</h3><p data-t="${p[4]}">${p[5]}</p></div></article>`).join('');
+const BEN = [['web','b1x','Innovative solutions'],['db','b2x','Secure and reliable'],['phone','b3x','Expert support'],['gear','b4x','Long-term partnership']];
+$('ben').innerHTML = BEN.map(b => `<div><span class="ico">${I[b[0]]}</span><span data-t="${b[1]}">${b[2]}</span></div>`).join('');
 const GETS = [['g1','Apps on Google Play'],['g2','Somali and English inside the app'],['g3','Your own admin to add and edit content'],['g4','Maps, photos, chat and notifications'],['g5','Hosting and monthly support']];
 $('gets').innerHTML = GETS.map(g => `<li><svg><use href="#chk"/></svg><span data-t="${g[0]}">${g[1]}</span></li>`).join('');
 const STEPS = [['t1h','Tell us your idea','t1p','Fill in the form or send a WhatsApp message.'],['t2h','We agree','t2p','Features, price and time in a simple agreement.'],
   ['t3h','We build, you test','t3p','Try the app on your own phone while we build it.'],['t4h','Launch and support','t4p','Published, with fixes and updates every month.']];
 $('steps').innerHTML = STEPS.map((s, i) => `<div class="step"><div class="n">${i + 1}</div><h3 data-t="${s[0]}">${s[1]}</h3><p data-t="${s[2]}">${s[3]}</p></div>`).join('');
-// laptop code lines
-const cols = ['#5d9bff', '#7ee0c3', '#f7c56b', '#c7a6ff', '#8fa8d8'];
-let g = '', y = 40;
-for (let i = 0; i < 17; i++) { let x = 150 + (i % 4 === 0 ? 0 : i % 3 === 0 ? 30 : 15); const n = 2 + (i * 7) % 4;
-  for (let j = 0; j < n; j++) { const w = 18 + (i * 13 + j * 29) % 60; g += `<rect x="${x}" y="${y}" width="${w}" height="5" rx="2" fill="${cols[(i + j) % 5]}"/>`; x += w + 8; if (x > 430) break; }
-  y += 12; }
-g += `<rect class="cursor" x="150" y="${y}" width="3" height="9" fill="#fff"/>`;
-document.getElementById('code').innerHTML = g;
 // language
 const SO = {
   tagline:'SOFTWARE IYO XALAL DIJITAAL', tagline2:'SOFTWARE IYO XALAL DIJITAAL', nHome:'Bogga hore', nSvc:'Adeegyada', nWork:'Shaqooyinka', nAbout:'Nagu saabsan', nContact:'Xiriir', quote:'Codso qiime',
@@ -285,15 +270,15 @@ const SO = {
   start:'Bilow mashruucaaga', wa:'WhatsApp noogu soo qor', st1:'Android & Web', st1s:'App-yo iyo websites', st2s:'Laba luqadood', st3:'Degdeg', st3s:'Keenis iyo taageero', slogan:'Si caqli leh u dhis.<br>Si dhakhso ah u kor.',
   kSvc:'Adeegyadayada', svcH:'Xalal dijitaal oo dhammaystiran', svcP:'Fikradda ilaa bilaabidda, waan dhisnaa waana daryeelnaa software-kaaga.',
   s1h:'Dhisidda app-yada', s1p:'App-yo Android ah oo ku jira Google Play', s2h:'Dhisidda websites', s2p:'Websites ganacsi iyo web app-yo', s3h:'Nidaamyada database', s3p:'Xog ammaan ah oo la isku halleyn karo', s4h:'Naqshadda UI/UX', s4p:'Shaashado qurux badan oo fudud', s5h:'Software ganacsi', s5p:'Nidaamyada dugsiga, bakhaarka iyo gaarsiinta', s6h:'IT iyo adeegyada cloud', s6p:'Dejin, martigelin iyo taageero',
-  kWork:'Shaqooyinkayaga', workH:'Mashaariicda aan dhisnay', workP:'Xalal dhab ah oo loogu talagalay ganacsiyada Soomaaliya.', p1t:'App mobile', p2t:'App mobile', p3t:'Web app', p4t:'Dashboard',
-  p1:'App kirada guryaha: ku raadi magaalo iyo qiime, sawirro, khariidad, la sheekayso dulaalka.', p2:'App gaarsiin oo dukaamada iyo suuqyada ah, mooto ayaa albaabka u keenta.', p3:'Xaadiriska, buundooyinka iyo warbixinnada ardayda ee macallimiinta.', p4:'Natiijooyinka dugsiga oo dhan, oo la wadaago macallimiinta.',
+  kWork:'Shaqooyinkayaga', workH:'Mashaariicda aan dhisnay', workP:'Xalal dhab ah oo loogu talagalay ganacsiyada Soomaaliya.', p1t:'App mobile', p2t:'App mobile', p3t:'Web app',
+  p1:'App kirada guryaha: ku raadi magaalo iyo qiime, sawirro, khariidad, la sheekayso dulaalka.', p2:'App gaarsiin oo dukaamada iyo suuqyada ah, mooto ayaa albaabka u keenta.', p3:'Xaadiriska, buundooyinka iyo warbixinnada ardayda ee macallimiinta.', 
   kAbout:'Ku saabsan NexaStack', aboutH:'Lammaanahaaga tiknoolajiyadda ee la isku halleyn karo', aboutP:'NexaStack waa istuudiyo software oo ku yaal Puntland, Soomaaliya. Waxaan dadka, dugsiyada iyo ganacsiyada ka caawinaa app-yo, websites iyo database-yo loogu talagalay habka ay u shaqeeyaan, Af-Soomaali iyo Ingiriisi.',
   g1:'App-yo ku jira Google Play', g2:'Af-Soomaali iyo Ingiriisi gudaha app-ka', g3:'Maamul kuu gaar ah oo aad wax ku darto oo aad wax ka beddesho', g4:'Khariidad, sawirro, wada-sheekeysi iyo ogeysiisyo', g5:'Martigelin iyo taageero bille ah',
   kHow:'Sida ay u shaqeyso', t1h:'Fikraddaada noo sheeg', t1p:'Buuxi foomka ama WhatsApp noogu soo dir.', t2h:'Waan isku raacnaa', t2p:'Waxyaabaha, qiimaha iyo waqtiga oo heshiis fudud ku qoran.', t3h:'Annagu waan dhisaynaa, adiguna waad tijaabinaysaa', t3p:'App-ka ku tijaabi taleefankaaga inta aan dhisayno.', t4h:'Bilaabid iyo taageero', t4p:'Waa la soo saaray, bil kasta waa la hagaajiyaa lana cusboonaysiiyaa.',
   kReq:'Diyaar ma u tahay?', reqH:'Aan wax weyn wada dhisno!', reqP:'Fikraddaada nooga warran. Waxaan kula soo xiriiri doonnaa WhatsApp ama taleefan, la-tashi bilaash ah.', loc:'Puntland, Soomaaliya', loc2:'Puntland, Soomaaliya',
   fName:'Magacaaga', fPhone:'Taleefan ama WhatsApp', fType:'Maxaad u baahan tahay?', o1:'App mobile', o2:'Website', o3:'Database ama nidaam', o4:'Nidaam dugsi', o5:'App gaarsiin', o6:'Kale',
   fDesc:'Sharax mashruucaaga', fBudget:'Miisaaniyadda', optional:'(ikhtiyaari)', ns:'Ma hubo', ns2:'Ma hubo', b1:'Ka yar $300', b4:'Ka badan $2,000', fWhen:'Goorma ayaad u baahan tahay?', t1:'Sida ugu dhakhsaha badan', t2:'Hal bil gudaheed', t3:'2–3 bilood',
-  send:'Dir codsiga', waSend:'Ku dir WhatsApp', fHome:'Bogga hore', fSvc:'Adeegyada', fWork:'Shaqooyinka', fAbout:'Nagu saabsan', fContact:'Xiriir', copy:'Tiknoolajiyad. La naqshadeeyay. La keenay.'
+  send:'Dir codsiga', waSend:'Ku dir WhatsApp', fHome:'Bogga hore', fSvc:'Adeegyada', fWork:'Shaqooyinka', fAbout:'Nagu saabsan', fContact:'Xiriir', copy:'Tiknoolajiyad. La naqshadeeyay. La keenay.', kTech:'Tiknoolajiyadda', techH:'Qalabka casriga ah ee aan wax ku dhisno', techP:'React, Expo iyo JavaScript ayaan app-yada iyo websites-ka ku dhisnaa. Python, Firebase, Supabase iyo PostgreSQL ayaan xogta u isticmaalnaa. GitHub iyo server-yada Linux ayaan ku soo saarnaa kuna maamulnaa.', b1x:'Xalal hal-abuur leh', b2x:'Ammaan oo la isku halleyn karo', b3x:'Taageero khibrad leh', b4x:'Iskaashi muddo dheer ah', p4t:'Naqshad website', p4:'Naqshad tusaale ah oo loogu talagalay dukaamada doonaya inay online wax ku iibiyaan.'
 };
 const HTMLKEYS = new Set(['slogan']);
 const MSG = {
