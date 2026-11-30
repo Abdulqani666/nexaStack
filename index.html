@@ -3,332 +3,643 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>NexaStack · Software & Digital Solutions</title>
-<meta name="description" content="NexaStack builds mobile apps, websites and databases for businesses in Somalia, in Somali and English.">
+<title>NexaStack · Mobile Apps, Websites & Business Software in Somalia</title>
+<meta name="description" content="NexaStack designs and builds mobile apps, websites, databases and custom business software for businesses, schools and organizations in Somalia and beyond. Somali and English.">
+<link rel="canonical" href="https://nexastack-xy4n.onrender.com/">
+<meta name="theme-color" content="#0B1426">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NexaStack">
+<meta property="og:title" content="NexaStack · Technology. Designed. Delivered.">
+<meta property="og:description" content="Mobile apps, websites, databases and business software, built in Somali and English.">
+<meta property="og:url" content="https://nexastack-xy4n.onrender.com/">
+<meta property="og:image" content="https://nexastack-xy4n.onrender.com/images/og-image.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="images/work/business-dashboard-sm.webp">
 <style>
-/* VOICE: confident software studio talking plainly to business owners
-   IDEA: a studio desk at night — laptop full of code, phone showing the finished app
-   PICTURE: glowing laptop + phone with the NexaStack mark on a deep blue field
-   COLOUR and TYPE: navy #071a3d field, electric blue #1a6dff, white; Plus Jakarta Sans + Inter
-   LAYOUT: dark hero with stats, white service row, portfolio cards, about + steps, blue CTA band, dark footer */
-:root{color-scheme:light dark;--bg:light-dark(#f4f7fd,#081329);--card:light-dark(#ffffff,#0f1f3f);--ink:light-dark(#0b1630,#e8eefc);--soft:light-dark(#4a5876,#9fb0d3);--line:light-dark(#dbe4f5,#1f3361);--blue:#1a6dff;--blueInk:light-dark(#0f5be0,#5d9bff);--navy:#071a3d;--navy2:#0b2a66}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* NexaStack: navy + blue software studio. Plus Jakarta Sans headings, Inter body.
+   Sections: nav, hero, services, work, technologies, about, process, contact, footer. */
+:root{--navy:#0B1426;--navy2:#0F172A;--blue:#2563EB;--blueD:#1D4ED8;--sky:#0EA5E9;--bg:#F8FAFC;--ink:#0F172A;--soft:#475569;--mut:#64748B;--line:#E2E8F0;--card:#fff;--r:16px;--sh:0 1px 2px rgba(15,23,42,.05),0 8px 24px -12px rgba(15,23,42,.12);--head:"Plus Jakarta Sans",Inter,system-ui,sans-serif}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
-h1{font-size:clamp(40px,6vw,68px);font-weight:800;letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;letter-spacing:-.01em}
-h3{font-size:18px;font-weight:700}
-p{margin:0}a{color:inherit}
-.band{padding:clamp(40px,5vw,80px) max(5vw,16px)}
-.wrap{max-width:1240px;margin:0 auto}
-.kick{display:flex;align-items:center;gap:10px;font:600 15px Inter;color:var(--blueInk);margin-bottom:10px}
-.kick::before{content:"";width:28px;height:3px;border-radius:3px;background:var(--blue)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px Inter;text-decoration:none;border:2px solid transparent;cursor:pointer;white-space:nowrap}
-.btn.primary{background:var(--blue);color:#fff;box-shadow:0 10px 24px -10px rgba(26,109,255,.8)}.btn.primary:hover{filter:brightness(1.1)}
-.btn.line{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
-.btn.light{background:#fff;color:var(--navy)}
-.btn svg{width:18px;height:18px}
-.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.lang button:focus-visible,nav a:focus-visible{outline:3px solid #7fb0ff;outline-offset:2px}
-/* nav */
-nav{position:sticky;top:0;z-index:9;background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
-nav .wrap{display:flex;align-items:center;gap:22px;padding:12px max(5vw,16px);flex-wrap:wrap}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.brand img{width:54px;height:30px;object-fit:contain}.brand b i{font-style:normal;color:#29a3ff}
-.brand b{display:block;font:800 24px "Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.01em;line-height:1}
-.brand small{display:block;font:600 10px Inter;letter-spacing:.04em;opacity:.8;margin-top:3px}
-nav .links{display:flex;gap:6px;flex-wrap:wrap}
-nav .links a{text-decoration:none;font-weight:500;padding:8px 14px;border-radius:10px;color:#dbe6ff}
-nav .links a:hover,nav .links a.on{background:var(--blue);color:#fff}
-.lang{display:flex;border:1.5px solid rgba(255,255,255,.3);border-radius:999px;padding:3px}
-.lang button{border:0;background:none;color:#c8d6f5;font:600 13px Inter;padding:6px 12px;border-radius:999px;cursor:pointer;min-height:32px}
-.lang button[aria-pressed=true]{background:#fff;color:var(--navy)}
-/* hero */
-.hero{background:radial-gradient(900px 500px at 78% 40%,#1c5fe0 0%,transparent 60%),linear-gradient(120deg,#061536 0%,#0a2560 55%,#0d3a99 100%);color:#fff;overflow:hidden;position:relative}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;align-items:center}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:var(--head);line-height:1.15;margin:0;letter-spacing:-.02em}
+p{margin:0}a{color:inherit}img{max-width:100%;height:auto;display:block}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:96px 0}
+.kick{display:inline-flex;align-items:center;gap:8px;color:var(--blue);font-weight:600;font-size:14px;letter-spacing:.02em}
+.kick::before{content:"";width:22px;height:2px;background:currentColor;border-radius:2px}
+.h2{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin-top:10px}
+.lead{color:var(--soft);font-size:17px;margin-top:14px;max-width:640px}
+.head{margin-bottom:44px}.head.c{text-align:center}.head.c .lead{margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,transform .2s,box-shadow .2s;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn.pri{background:var(--blue);color:#fff;box-shadow:0 8px 20px -10px rgba(37,99,235,.8)}.btn.pri:hover{background:var(--blueD);transform:translateY(-1px)}
+.btn.ghost{color:#fff;border-color:rgba(255,255,255,.28)}.btn.ghost:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.5)}
+.btn.out{border-color:var(--line);background:#fff;color:var(--ink)}.btn.out:hover{border-color:var(--blue);color:var(--blue)}
+.btn[disabled]{opacity:.7;cursor:progress;transform:none}
 
-.hero .lead{font-size:19px;color:#d4e0fb;margin-top:20px;max-width:560px}
-.hero .ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
-.stats{display:flex;flex-wrap:wrap;gap:0;margin-top:36px}
-.stat{display:flex;align-items:center;gap:12px;padding:0 22px;border-left:1px solid rgba(255,255,255,.25)}
-.stat:first-child{padding-left:0;border-left:0}
-.stat svg{width:30px;height:30px;flex:none}
-.stat b{display:block;font:800 19px "Plus Jakarta Sans",Inter,sans-serif}.stat small{display:block;color:#c3d3f6;font-size:13px}
-.heroPic{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);border:1px solid rgba(255,255,255,.15)}.heroPic img{display:block;width:100%;height:clamp(300px,34vw,440px);object-fit:cover;object-position:62% 50%}.heroPic .tag{text-shadow:0 2px 12px rgba(0,0,0,.6);position:absolute;right:18px;top:18px}
-.heroPic .tag{font:italic 700 clamp(20px,2.4vw,30px)/1.15 "Plus Jakarta Sans",Inter,sans-serif;transform:rotate(-6deg);text-align:right;color:#fff}
-.heroPic .tag::after{content:"";display:block;height:3px;width:70%;margin:8px 0 0 auto;background:#3d8bff;border-radius:3px}
-@media(prefers-reduced-motion:no-preference){.heroPic{animation:up .9s cubic-bezier(.2,.8,.2,1) both}@keyframes up{from{opacity:0;translate:0 30px}}}
+/* nav */
+.nav{position:sticky;top:0;z-index:50;background:rgba(11,20,38,.92);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid rgba(255,255,255,.07);color:#fff}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:72px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;flex:none}
+.brand img{width:44px;height:25px;object-fit:contain}
+.brand b{font:800 20px/1 var(--head);letter-spacing:-.02em}.brand b i{font-style:normal;color:var(--sky)}
+.links{display:flex;gap:2px;margin-inline:auto}
+.links a{padding:8px 13px;border-radius:9px;font-size:14.5px;font-weight:500;color:#cbd5e1;text-decoration:none;transition:color .2s,background .2s}
+.links a:hover{color:#fff;background:rgba(255,255,255,.06)}.links a.on{color:#fff;background:rgba(37,99,235,.35)}
+.lang{display:flex;border:1px solid rgba(255,255,255,.18);border-radius:10px;padding:3px;flex:none}
+.lang button{border:0;background:none;color:#cbd5e1;font-weight:600;font-size:13px;padding:6px 10px;border-radius:7px;cursor:pointer;min-width:38px}
+.lang button[aria-pressed=true]{background:#fff;color:var(--navy)}
+.nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+.burger{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.18);border-radius:10px;background:none;cursor:pointer;place-items:center;flex:none}
+.burger span{display:block;width:18px;height:2px;background:#fff;border-radius:2px;position:relative;transition:background .2s}
+.burger span::before,.burger span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:#fff;border-radius:2px;transition:transform .25s}
+.burger span::before{top:-6px}.burger span::after{top:6px}
+.burger[aria-expanded=true] span{background:transparent}.burger[aria-expanded=true] span::before{transform:translateY(6px) rotate(45deg)}.burger[aria-expanded=true] span::after{transform:translateY(-6px) rotate(-45deg)}
+.mnav{display:none}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;padding:72px 0 88px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-30% -10% auto 35%;height:120%;background:radial-gradient(closest-side,rgba(37,99,235,.35),transparent);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:500;color:#bfdbfe;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);padding:6px 12px;border-radius:99px}
+.eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:#22c55e}
+.hero h1{font-size:clamp(34px,4.4vw,54px);font-weight:800;margin:20px 0 18px}
+.hero h1 em{font-style:normal;color:#60a5fa}
+.hero .sub{color:#cbd5e1;font-size:18px;max-width:540px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.trust{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:34px;padding-top:24px;border-top:1px solid rgba(255,255,255,.1);font-size:14px;color:#cbd5e1;list-style:none;padding-left:0}
+.trust li{display:flex;align-items:center;gap:8px}.trust svg{width:18px;height:18px;color:var(--sky);flex:none}
+.devices{position:relative;padding:0 0 36px 0}
+.browser{border-radius:14px;background:#1e293b;padding:0;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.8);border:1px solid rgba(255,255,255,.12)}
+.browser .bar{height:30px;display:flex;align-items:center;gap:6px;padding:0 12px;background:#111c33}
+.browser .bar i{width:10px;height:10px;border-radius:50%;background:#334155}
+.browser img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.phone{position:absolute;right:-10px;bottom:0;width:29%;border-radius:12% / 6%;box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 2px rgba(255,255,255,.14)}
+.devices figcaption{position:absolute;left:0;bottom:0;font-size:12.5px;color:#94a3b8}
+
 /* services */
-.center{text-align:center}.center .kick{justify-content:center}
-.center p.sub{color:var(--soft);margin-top:10px}
-.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px}.svc .big{padding:0;overflow:hidden}.svc .big img{display:block;width:100%;height:190px;object-fit:cover}.svc .big .ico,.svc .big h3,.svc .big p{margin-inline:18px}.svc .big .ico{margin-top:-26px;position:relative;box-shadow:0 6px 16px -6px rgba(11,42,102,.5);background:var(--card)}.svc .big p{margin-bottom:20px}
-.svc article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 18px;box-shadow:0 14px 30px -22px rgba(11,42,102,.45);display:flex;flex-direction:column;gap:10px}
-.ico{width:52px;height:52px;border-radius:50%;background:light-dark(#e6efff,#13306a);display:grid;place-items:center}
-.ico svg{width:28px;height:28px}
-.svc p{color:var(--soft);font-size:14px}
-/* portfolio */
-.head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap}
-.head p{color:var(--soft);margin-top:6px}
-.port{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:28px}
-.pc{border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
-.pc .shot{height:200px;position:relative;background:linear-gradient(160deg,#dbe7ff,#b8cdf5)}
-.pc .shot svg,.pc .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.pc .pill{position:absolute;left:14px;bottom:14px;background:var(--blue);color:#fff;font:600 13px Inter;padding:4px 12px;border-radius:999px}
-.pc .txt{padding:16px 18px}.pc .txt p{color:var(--soft);font-size:14px;margin-top:6px}
-/* about + steps */
-.techRow{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:40px;align-items:center}.techRow>img{width:100%;border-radius:18px;border:1px solid var(--line)}.techRow p{color:var(--soft);margin-top:12px}.benefits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:22px}.benefits div{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;font-weight:600}.benefits .ico{width:42px;height:42px;flex:none}.benefits .ico svg{width:22px;height:22px}
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 44px;align-items:center}.about>div:last-child{grid-column:1/-1}.teamImg{width:100%;border-radius:18px;object-fit:cover;aspect-ratio:12/7}.about .steps{grid-template-columns:repeat(4,minmax(0,1fr))}
-.about h2 span{color:var(--blueInk)}
-.about p{color:var(--soft);margin-top:14px}
-.gets{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:10px}
-.gets li{display:flex;gap:10px;align-items:flex-start;font-weight:500}
-.gets svg{flex:none;width:22px;height:22px;margin-top:2px}
-.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
-.step .n{width:38px;height:38px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font:800 17px "Plus Jakarta Sans",Inter,sans-serif;margin-bottom:12px}
-.step p{color:var(--soft);font-size:15px;margin-top:6px}
-/* request */
-.req{background:linear-gradient(125deg,#0b2a66,#1a6dff);color:#fff}
-.req .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:start}
-.req .intro p{color:#dbe6ff;margin-top:12px}
-.req .contact{display:grid;gap:12px;margin-top:26px}
-.req .contact div{display:flex;gap:12px;align-items:center}
-.req .contact svg{width:22px;height:22px;flex:none}
-.req .contact a{color:#fff;font-weight:600;overflow-wrap:anywhere}
-form,.done{background:var(--card);color:var(--ink);border-radius:20px;padding:clamp(20px,3vw,30px);display:grid;gap:16px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
-label{display:grid;gap:6px;font-weight:600;font-size:15px}
-label .opt{font-weight:400;color:var(--soft)}
-input,select,textarea{font:16px Inter;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px;width:100%}
-textarea{min-height:110px;resize:vertical}
-.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
-.err{color:#d6204f;font-size:14px;font-weight:500}
-.done h3{font-size:22px}.done p{color:var(--soft)}
-footer{background:var(--navy);color:#c8d6f5;padding:28px max(5vw,16px) 18px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:18px 30px;align-items:center}
-footer .flinks{display:flex;gap:18px;flex-wrap:wrap;margin-right:auto}
-footer .flinks a{text-decoration:none;color:#dbe6ff;font-size:14px}
-footer .fban{width:100%;max-width:760px;margin:0 auto 26px;display:block;border-radius:14px;border:1px solid rgba(255,255,255,.12)}footer .copy{border-top:1px solid rgba(255,255,255,.12);margin-top:18px;padding-top:14px;text-align:center;font-size:13px}
-@media(max-width:1100px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}.port{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:900px){.hero .wrap,.about,.req .wrap,.techRow{grid-template-columns:minmax(0,1fr)}.about .steps{grid-template-columns:repeat(2,minmax(0,1fr))}nav .links{display:none}}
-@media(max-width:600px){.svc,.port,.steps,.row2,.benefits,.about .steps{grid-template-columns:minmax(0,1fr)}.stat{padding:0 14px}.stat:last-child{display:none}nav .btn{display:none}.heroPic .tag{font-size:18px}.heroPic img{height:260px;object-position:85% 50%}}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.svc .card{padding:26px;transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column}
+.svc .card:hover{transform:translateY(-3px);border-color:#bfdbfe;box-shadow:0 18px 40px -20px rgba(37,99,235,.35)}
+.ico{width:48px;height:48px;border-radius:12px;background:#eff6ff;color:var(--blue);display:grid;place-items:center;flex:none}
+.ico svg{width:24px;height:24px}
+.svc h3{font-size:19px;margin:18px 0 8px}.svc p{color:var(--soft);font-size:15px}
+.more{margin-top:auto;padding-top:16px}
+.more button{border:0;background:none;padding:6px 0;color:var(--blue);font-weight:600;font-size:14.5px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.more button svg{width:16px;height:16px;transition:transform .25s}.more button[aria-expanded=true] svg{transform:rotate(90deg)}
+.more ul{margin:10px 0 4px;padding:0;list-style:none;display:grid;gap:7px;font-size:14px;color:var(--soft)}
+.more li{display:flex;gap:9px}.more li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--sky);margin-top:9px;flex:none}
+.more a{display:inline-block;margin-top:10px;font-weight:600;font-size:14px;color:var(--ink)}
+
+/* work */
+#work{background:#fff;border-block:1px solid var(--line)}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.pj{overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.pj:hover{transform:translateY(-3px);box-shadow:0 22px 44px -22px rgba(15,23,42,.35)}
+.pj .shot{position:relative;background:#f1f5f9;border-bottom:1px solid var(--line);cursor:pointer;border:0;padding:0;display:block;width:100%}
+.pj .shot img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top left;transition:transform .5s}
+.pj:hover .shot img{transform:scale(1.03)}
+.tagx{position:absolute;left:12px;top:12px;font-size:12px;font-weight:600;padding:4px 10px;border-radius:99px;background:rgba(11,20,38,.82);color:#fff}
+.pj .bd{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.cat{font-size:13px;font-weight:600;color:var(--blue)}
+.pj h3{font-size:19px;margin:4px 0 8px}.pj p{color:var(--soft);font-size:14.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 18px}
+.chips span{font-size:12px;font-weight:500;padding:3px 9px;border-radius:7px;background:#f1f5f9;color:#334155}
+.pj .btn{margin-top:auto;align-self:flex-start;min-height:42px;font-size:14px}
+.note{margin-top:28px;color:var(--mut);font-size:14px;text-align:center}
+dialog{border:0;padding:0;border-radius:20px;width:min(1040px,100% - 24px);max-height:calc(100% - 24px);box-shadow:0 40px 100px rgba(0,0,0,.45);color:var(--ink)}
+dialog::backdrop{background:rgba(11,20,38,.7);backdrop-filter:blur(3px)}
+dialog[open]{animation:pop .25s ease}@keyframes pop{from{opacity:0;transform:translateY(12px)}}
+.dlg img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;background:#f1f5f9}
+.dlg .bd{padding:26px 30px 30px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+.dlg h3{font-size:24px;margin:4px 0 10px}.dlg p{color:var(--soft)}
+.dlg ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
+.dlg li{display:flex;gap:10px}.dlg li svg{width:20px;height:20px;color:var(--blue);flex:none;margin-top:2px}
+.dlg .x{position:absolute;right:14px;top:14px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(11,20,38,.75);color:#fff;font-size:22px;cursor:pointer;line-height:1}
+.dlg .act{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+/* tech */
+.tech{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}
+.tech .card{padding:20px}
+.tech h3{font-size:15px;margin-bottom:14px;color:var(--soft);font-family:Inter;font-weight:600;letter-spacing:0}
+.tl{display:grid;gap:10px;list-style:none;margin:0;padding:0}
+.tl li{display:flex;align-items:center;gap:10px;font-weight:500;font-size:14.5px}
+.tl svg{width:22px;height:22px;flex:none}
+.tl .st{margin-left:auto;font-size:11px;font-weight:600;padding:2px 7px;border-radius:6px;background:#dcfce7;color:#15803d;white-space:nowrap}
+.tl .st.l{background:#fef3c7;color:#a16207}
+.legend{display:flex;justify-content:center;gap:18px;margin-top:22px;font-size:13.5px;color:var(--mut)}
+.legend span{display:inline-flex;align-items:center;gap:7px}.legend i{width:10px;height:10px;border-radius:3px;background:#22c55e}.legend i.l{background:#eab308}
+
+/* about */
+#about{background:#fff;border-block:1px solid var(--line)}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.about .pic{border-radius:20px;overflow:hidden;box-shadow:var(--sh)}
+.about .pic img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:62% 50%}
+.mv{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.mv .card{padding:20px;box-shadow:none;background:var(--bg)}
+.mv h3{font-size:16px;margin-bottom:6px}.mv p{font-size:14.5px;color:var(--soft)}
+.values{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:56px}
+.values .card{padding:20px;box-shadow:none}
+.values h3{font-size:16px;margin:12px 0 6px}.values p{font-size:14px;color:var(--soft)}
+.values .ico{width:40px;height:40px}.values .ico svg{width:20px;height:20px}
+.approach{margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.approach div{padding:18px 20px;border-radius:14px;background:var(--navy);color:#cbd5e1;font-size:14.5px}
+.approach b{display:block;color:#fff;font-family:var(--head);font-size:16px;margin-bottom:4px}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;list-style:none;margin:0;padding:0;position:relative;counter-reset:s}
+.steps::before{content:"";position:absolute;left:4%;right:4%;top:23px;height:2px;background:linear-gradient(90deg,var(--blue),var(--sky))}
+.steps li{position:relative;text-align:center;padding:0 4px}
+.steps .n{width:48px;height:48px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:#fff;border:2px solid var(--blue);color:var(--blue);font:800 17px var(--head);position:relative}
+.steps h3{font-size:16px;margin-bottom:6px}.steps p{font-size:13.5px;color:var(--soft)}
+
+/* contact */
+#contact{background:var(--navy);color:#fff}
+.ct{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:56px;align-items:start}
+#contact .kick{color:#60a5fa}#contact .lead{color:#cbd5e1}
+.cl{display:grid;gap:12px;margin-top:30px}
+.cl a,.cl div{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);text-decoration:none;transition:background .2s,border-color .2s}
+.cl a:hover{background:rgba(255,255,255,.09);border-color:rgba(255,255,255,.25)}
+.cl .ico{background:rgba(37,99,235,.25);color:#93c5fd}
+.cl small{display:block;color:#94a3b8;font-size:13px}.cl b{font-weight:600;word-break:break-word}
+.form{background:#fff;color:var(--ink);border-radius:20px;padding:30px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.form h3{font-size:20px;margin-bottom:4px}.form .hint{color:var(--mut);font-size:14px;margin-bottom:20px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{display:block;margin-bottom:14px}
+.f>span{display:block;font-size:14px;font-weight:600;margin-bottom:6px}.f>span em{font-style:normal;color:var(--mut);font-weight:400}
+.f input,.f select,.f textarea{width:100%;min-height:48px;border:1px solid #cbd5e1;border-radius:11px;background:#fff;padding:11px 13px;font-size:16px;transition:border-color .2s,box-shadow .2s}
+.f textarea{min-height:120px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px rgba(37,99,235,.15)}
+.f [aria-invalid=true]{border-color:#dc2626;box-shadow:0 0 0 4px rgba(220,38,38,.1)}
+.f .e{display:block;color:#b91c1c;font-size:13px;margin-top:5px;min-height:0}
+.form .btn{width:100%;margin-top:6px}
+.spin{width:18px;height:18px;border-radius:50%;border:2.5px solid rgba(255,255,255,.4);border-top-color:#fff;animation:sp .8s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+.small{font-size:13px;color:var(--mut);margin-top:12px;text-align:center}.small a{color:var(--blue)}
+.res{text-align:center;padding:16px 4px}
+.res .big{width:64px;height:64px;border-radius:50%;margin:0 auto 16px;display:grid;place-items:center}
+.res .big svg{width:32px;height:32px}
+.res.ok .big{background:#dcfce7;color:#16a34a}.res.bad .big{background:#fee2e2;color:#dc2626}
+.res h3{font-size:22px;margin-bottom:8px}.res p{color:var(--soft);max-width:420px;margin:0 auto 20px}
+.res .acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.res .btn{width:auto}
+
+/* footer */
+footer{background:#070d1a;color:#94a3b8;padding:64px 0 28px;font-size:14.5px}
+.fg{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:36px}
+footer h3{color:#fff;font-size:15px;margin-bottom:14px;font-family:Inter;letter-spacing:0}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+footer .brand{margin-bottom:14px}
+.fb{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;border-top:1px solid #1e293b;margin-top:44px;padding-top:22px;font-size:13.5px}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+
+/* responsive */
+@media (max-width:1100px){
+  .links a{padding:8px 9px;font-size:14px}
+  .tech{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .values{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .steps{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:30px}.steps::before{display:none}
+}
+@media (max-width:960px){
+  .links,.nav .btn.pri{display:none}
+  .burger{display:grid}.lang{margin-left:auto}
+  .mnav{display:block;position:fixed;inset:72px 0 auto;background:var(--navy);border-bottom:1px solid rgba(255,255,255,.1);padding:10px 20px 22px;transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;z-index:49}
+  .mnav.open{opacity:1;transform:none;visibility:visible}
+  .mnav a{display:block;padding:14px 4px;color:#e2e8f0;text-decoration:none;font-weight:500;font-size:17px;border-bottom:1px solid rgba(255,255,255,.07)}
+  .mnav .btn{width:100%;margin-top:16px;border:0}
+  .hero .wrap,.about,.ct{grid-template-columns:minmax(0,1fr)}
+  .hero{padding:48px 0 64px}
+  .devices{max-width:620px}
+  .svc,.work{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fg{grid-template-columns:1fr 1fr}
+  .dlg .bd{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:640px){
+  section{padding:68px 0}
+  .wrap{width:min(1180px,100% - 32px)}
+  .brand b{font-size:18px}.brand img{width:38px}
+  .hero h1{font-size:33px}.hero .sub{font-size:16.5px}
+  .cta .btn{flex:1 1 100%}
+  .trust{gap:10px 18px;font-size:13.5px}
+  .phone{width:31%;right:-4px}
+  .svc,.work,.tech,.values,.approach,.mv,.row2,.fg{grid-template-columns:minmax(0,1fr)}
+  .steps{grid-template-columns:minmax(0,1fr);row-gap:0}
+  .steps li{display:grid;grid-template-columns:48px 1fr;column-gap:16px;text-align:left;padding:0 0 22px;position:relative}
+  .steps li:not(:last-child)::after{content:"";position:absolute;left:23px;top:50px;bottom:2px;width:2px;background:#bfdbfe}
+  .steps .n{margin:0;grid-row:span 2}
+  .steps h3{margin-top:12px}
+  .form{padding:22px 18px}
+  .dlg .bd{padding:20px}
+  .lead{font-size:16px}
+}
 </style>
 </head>
 <body>
+<script>document.documentElement.classList.add('js')</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <linearGradient id="gN" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3d8bff"/><stop offset="1" stop-color="#1450d6"/></linearGradient>
-    <symbol id="logo" viewBox="0 0 46 40"><path d="M2 38 12 2h9l-10 36z" fill="url(#gN)"/><path d="M12 2h9l12 36h-9z" fill="#2d7bff" opacity=".85"/><path d="M25 38 35 2h9L34 38z" fill="url(#gN)"/></symbol>
-    <symbol id="chk" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#1a6dff"/><path d="M7 12.5l3 3 7-7" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol>
-  </defs>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 13.8c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-checkc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor" opacity=".14"/><path d="M8 12.5l2.7 2.7L16.5 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/></g></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></g></symbol>
+  <symbol id="i-alert" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 8v5M12 16.5v.01"/><circle cx="12" cy="12" r="9.5"/></g></symbol>
 </svg>
 
-<nav><div class="wrap">
-  <a class="brand" href="#top"><img src="images/logo-n.png" alt="" width="54" height="30"><span><b>Nexa<i>Stack</i></b><small data-t="tagline">SOFTWARE &amp; DIGITAL SOLUTIONS</small></span></a>
-  <div class="links"><a href="#top" class="on" data-t="nHome">Home</a><a href="#services" data-t="nSvc">Services</a><a href="#work" data-t="nWork">Our Work</a><a href="#about" data-t="nAbout">About</a><a href="#request" data-t="nContact">Contact</a></div>
-  <div class="lang" role="group" aria-label="Language"><button id="lEn" aria-pressed="true">EN</button><button id="lSo" aria-pressed="false">SO</button></div>
-  <a class="btn primary" href="#request"><svg viewBox="0 0 24 24" fill="#fff"><path d="M2 11 22 3l-7 19-3-8z"/></svg><span data-t="quote">Get a Quote</span></a>
-</div></nav>
-
-<header class="band hero" id="top"><div class="wrap">
-  <div>
-    <h1><span data-t="h1a">Technology. Designed.</span> <span style="color:#3d8bff" data-t="h1b">Delivered.</span></h1>
-    <p class="lead" data-t="lead">We build modern mobile apps, websites and reliable databases to help your business grow, in Somali and English.</p>
-    <div class="ctas">
-      <a class="btn primary" href="#request"><span data-t="start">Start your project</span><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn line" id="waTop" href="#"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 13.8c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.2 1.4 2.5 1.6.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg><span data-t="wa">WhatsApp us</span></a>
-    </div>
-    <div class="stats">
-      <div class="stat"><svg viewBox="0 0 24 24" fill="#fff"><rect x="6" y="2" width="12" height="20" rx="3"/><rect x="8" y="5" width="8" height="12" rx="1" fill="#1a6dff"/></svg><span><b data-t="st1">Android &amp; Web</b><small data-t="st1s">Apps and websites</small></span></div>
-      <div class="stat"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span><b>SO + EN</b><small data-t="st2s">Two languages</small></span></div>
-      <div class="stat"><svg viewBox="0 0 24 24" fill="#fff"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><span><b data-t="st3">Fast</b><small data-t="st3s">Delivery &amp; support</small></span></div>
-    </div>
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <a class="brand" href="#home" aria-label="NexaStack home"><img src="images/logo-n.png" alt="" width="44" height="25"><b>Nexa<i>Stack</i></b></a>
+  <div class="links">
+    <a href="#home" data-t="nHome">Home</a><a href="#services" data-t="nSvc">Services</a><a href="#work" data-t="nWork">Our Work</a><a href="#about" data-t="nAbout">About</a><a href="#technologies" data-t="nTech">Technologies</a><a href="#contact" data-t="nContact">Contact</a>
   </div>
-  <div class="heroPic"><img src="images/hero-workspace.jpg" alt="Laptop with code and the NexaStack app on a phone" width="1056" height="324"><div class="tag" data-t="slogan">Build smarter.<br>Grow faster.</div></div>
+  <div class="lang" role="group" aria-label="Language"><button id="lEn" type="button" aria-pressed="true">EN</button><button id="lSo" type="button" aria-pressed="false">SO</button></div>
+  <a class="btn pri" href="#contact" data-t="start">Start a Project</a>
+  <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mnav"><span></span></button>
+</div></nav>
+<div class="mnav" id="mnav">
+  <a href="#home" data-t="nHome">Home</a><a href="#services" data-t="nSvc">Services</a><a href="#work" data-t="nWork">Our Work</a><a href="#about" data-t="nAbout">About</a><a href="#technologies" data-t="nTech">Technologies</a><a href="#contact" data-t="nContact">Contact</a>
+  <a class="btn pri" href="#contact" data-t="start">Start a Project</a>
+</div>
+
+<main>
+<header class="hero" id="home"><div class="wrap">
+  <div>
+    <span class="eyebrow" data-t="eyebrow">Software studio · Puntland, Somalia</span>
+    <h1 data-t="h1" data-html>We Build Digital Solutions That <em>Move Businesses Forward.</em></h1>
+    <p class="sub" data-t="heroP">We design and develop mobile applications, websites, databases, and custom software that help businesses operate smarter and grow.</p>
+    <div class="cta">
+      <a class="btn pri" href="#contact"><span data-t="start">Start a Project</span><svg><use href="#i-arrow"/></svg></a>
+      <a class="btn ghost" href="#services" data-t="explore">Explore Our Services</a>
+    </div>
+    <ul class="trust">
+      <li><svg><use href="#i-check"/></svg><span data-t="tr1">Android, iOS & Web</span></li>
+      <li><svg><use href="#i-check"/></svg><span data-t="tr2">Somali & English</span></li>
+      <li><svg><use href="#i-check"/></svg><span data-t="tr3">Support after launch</span></li>
+    </ul>
+  </div>
+  <figure class="devices" style="margin:0">
+    <div class="browser"><div class="bar"><i></i><i></i><i></i></div>
+      <img src="images/work/business-dashboard-sm.webp" srcset="images/work/business-dashboard-sm.webp 960w, images/work/business-dashboard.webp 1920w" sizes="(max-width:960px) 92vw, 600px" width="960" height="600" alt="Business dashboard web app showing revenue, orders and sales by branch" fetchpriority="high"></div>
+    <img class="phone" src="images/work/phone-home.webp" width="636" height="1320" alt="Delivery mobile app home screen with nearby restaurants">
+    <figcaption data-t="heroCap">Demo screens from our portfolio</figcaption>
+  </figure>
 </div></header>
 
-<section class="band" id="services"><div class="wrap center">
-  <div class="kick" data-t="kSvc">Our Services</div>
-  <h2 data-t="svcH">Complete digital solutions</h2>
-  <p class="sub" data-t="svcP">From idea to launch, we build and look after your software.</p>
-  <div class="svc" id="svc" style="text-align:left"></div>
+<section id="services"><div class="wrap">
+  <div class="head c rv"><span class="kick" data-t="kSvc">Our Services</span><h2 class="h2" data-t="svcH">Everything you need to go digital</h2><p class="lead" data-t="svcP">From the first idea to launch and support, we plan, design, build and look after your software.</p></div>
+  <div class="svc" id="svc"></div>
 </div></section>
 
-<section class="band" id="work" style="padding-top:0"><div class="wrap">
-  <div class="head"><div><div class="kick" data-t="kWork">Our Portfolio</div><h2 data-t="workH">Projects we've built</h2><p data-t="workP">Real solutions for real businesses in Somalia.</p></div></div>
-  <div class="port" id="port"></div>
+<section id="work"><div class="wrap">
+  <div class="head rv"><span class="kick" data-t="kWork">Our Work</span><h2 class="h2" data-t="workH">Software we design and build</h2><p class="lead" data-t="workP">A look at the kind of systems we make. Open any project to see the full screen and what it does.</p></div>
+  <div class="work" id="work-grid"></div>
+  <p class="note rv" data-t="workNote">These are demo and concept projects made by NexaStack to show our work. The screens use sample data.</p>
 </div></section>
 
-<section class="band" id="tech" style="padding-top:0"><div class="wrap techRow">
-  <div><div class="kick" data-t="kTech">Technologies</div><h2 data-t="techH">Modern tools we build with</h2><p data-t="techP">React, Expo and JavaScript for apps and websites. Python, Firebase, Supabase and PostgreSQL for data. GitHub and Linux servers to deliver and run them.</p>
-  <div class="benefits" id="ben"></div></div>
-  <img src="images/technology-icons.jpg" alt="Logos of React, Expo, JavaScript, Python, Firebase, PostgreSQL, GitHub, VS Code and Linux" loading="lazy">
+<section id="technologies"><div class="wrap">
+  <div class="head c rv"><span class="kick" data-t="kTech">Technologies</span><h2 class="h2" data-t="techH">Modern, proven tools</h2><p class="lead" data-t="techP">The tools we build with today, and the ones we are learning. We pick what fits your project and budget.</p></div>
+  <div class="tech" id="tech"></div>
+  <div class="legend"><span><i></i><span data-t="inUse">In use</span></span><span><i class="l"></i><span data-t="learning">Learning</span></span></div>
 </div></section>
 
-<section class="band" id="about" style="background:var(--card)"><div class="wrap about">
-  <div>
-    <div class="kick" data-t="kAbout">About NexaStack</div>
-    <h2 data-t="aboutH">Your trusted technology partner</h2>
-    <p data-t="aboutP">NexaStack is a software studio in Puntland, Somalia. We help people, schools and businesses do more with apps, websites and databases built for how they work, in Somali and English.</p>
-    <ul class="gets" id="gets"></ul>
+<section id="about"><div class="wrap">
+  <div class="about">
+    <div class="rv">
+      <span class="kick" data-t="kAbout">About NexaStack</span>
+      <h2 class="h2" data-t="aboutH">Technology Should Make Business Simpler.</h2>
+      <p class="lead" data-t="aboutP">NexaStack is a software studio based in Puntland, Somalia. We focus on practical digital solutions: apps, websites and systems that help businesses, schools and organizations save time, reduce mistakes and serve people better. Everything we build can work in Somali and English.</p>
+      <div class="mv">
+        <div class="card"><h3 data-t="misH">Our mission</h3><p data-t="misP">To build reliable, easy-to-use software that solves real problems for local businesses and organizations.</p></div>
+        <div class="card"><h3 data-t="visH">Our vision</h3><p data-t="visP">A Somalia where every business, school and organization can use good technology to grow.</p></div>
+      </div>
+    </div>
+    <figure class="pic rv" style="margin:0"><img src="images/developer-workspace.webp" width="1056" height="324" loading="lazy" alt="Development workspace with a laptop showing code and a phone with the NexaStack app"></figure>
   </div>
-  <img class="teamImg" src="images/developer-team.jpg" alt="Developers working together at a laptop" loading="lazy">
-  <div>
-    <div class="kick" data-t="kHow">How it works</div>
-    <div class="steps" id="steps"></div>
-  </div>
+  <div class="values" id="values"></div>
+  <div class="approach rv" id="approach"></div>
 </div></section>
 
-<section class="band req" id="request"><div class="wrap">
-  <div class="intro">
-    <div class="kick" style="color:#cfe0ff" data-t="kReq">Ready to start?</div>
-    <h2 data-t="reqH">Let's build something great together!</h2>
-    <p data-t="reqP">Tell us about your idea. We will contact you on WhatsApp or by phone for a free consultation.</p>
-    <div class="contact">
-      <div><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><a id="waNum" href="#">+252 90 798 1480</a></div>
-      <div><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>abdiqanimuse124@gmail.com</span></div>
-      <div><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span data-t="loc">Puntland, Somalia</span></div>
+<section id="process"><div class="wrap">
+  <div class="head c rv"><span class="kick" data-t="kProc">Our Development Process</span><h2 class="h2" data-t="procH">How we work with you</h2><p class="lead" data-t="procP">A clear process, so you always know what is happening and what comes next.</p></div>
+  <ol class="steps rv" id="steps"></ol>
+</div></section>
+
+<section id="contact"><div class="wrap ct">
+  <div class="rv">
+    <span class="kick" data-t="kContact">Start a Project</span>
+    <h2 class="h2" data-t="ctH">Let's build something useful together.</h2>
+    <p class="lead" data-t="ctP">Tell us about your idea. We will reply on WhatsApp or by phone, and the first consultation is free.</p>
+    <div class="cl">
+      <a id="waCard" href="https://wa.me/252907981480" target="_blank" rel="noopener"><span class="ico"><svg><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><b>+252 90 798 1480</b></span></a>
+      <a href="mailto:abdiqanimuse124@gmail.com"><span class="ico"><svg><use href="#i-mail"/></svg></span><span><small data-t="emailL">Email</small><b>abdiqanimuse124@gmail.com</b></span></a>
+      <div><span class="ico"><svg><use href="#i-pin"/></svg></span><span><small data-t="locL">Location</small><b data-t="loc">Puntland, Somalia</b></span></div>
     </div>
   </div>
-  <div>
+  <div class="form rv">
     <form id="f" novalidate>
+      <h3 data-t="fH">Project inquiry</h3><p class="hint" data-t="fHint">Fields marked * are required.</p>
       <div class="row2">
-        <label><span data-t="fName">Your name</span><input id="name" autocomplete="name" maxlength="80"></label>
-        <label><span data-t="fPhone">Phone or WhatsApp</span><input id="phone" type="tel" autocomplete="tel" placeholder="+252 …" maxlength="25"></label>
+        <label class="f"><span><span data-t="fName">Your name</span> *</span><input id="name" name="name" autocomplete="name" maxlength="80" aria-describedby="e-name" required><small class="e" id="e-name"></small></label>
+        <label class="f"><span><span data-t="fPhone">Phone or WhatsApp</span> *</span><input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+252 …" maxlength="25" aria-describedby="e-phone" required><small class="e" id="e-phone"></small></label>
       </div>
-      <label><span data-t="fType">What do you need?</span>
-        <select id="type"><option value="Mobile app" data-t="o1">Mobile app</option><option value="Website" data-t="o2">Website</option><option value="Database / system" data-t="o3">Database or system</option><option value="School system" data-t="o4">School system</option><option value="Delivery app" data-t="o5">Delivery app</option><option value="Other" data-t="o6">Other</option></select></label>
-      <label><span data-t="fDesc">Describe your project</span><textarea id="desc" maxlength="2000" placeholder="What should people be able to do?"></textarea></label>
       <div class="row2">
-        <label><span><span data-t="fBudget">Budget</span> <span class="opt" data-t="optional">(optional)</span></span>
-          <select id="budget"><option value="Not sure" data-t="ns">Not sure</option><option value="Under $300" data-t="b1">Under $300</option><option value="$300–$800">$300–$800</option><option value="$800–$2,000">$800–$2,000</option><option value="Above $2,000" data-t="b4">Above $2,000</option></select></label>
-        <label><span data-t="fWhen">When do you need it?</span>
-          <select id="when"><option value="Not sure" data-t="ns2">Not sure</option><option value="As soon as possible" data-t="t1">As soon as possible</option><option value="Within 1 month" data-t="t2">Within 1 month</option><option value="2–3 months" data-t="t3">2–3 months</option></select></label>
+        <label class="f"><span><span data-t="fEmail">Email</span> <em data-t="opt">(optional)</em></span><input id="email" name="email" type="email" autocomplete="email" maxlength="120" aria-describedby="e-email"><small class="e" id="e-email"></small></label>
+        <label class="f"><span><span data-t="fType">Project type</span> *</span>
+          <select id="type" name="type"><option value="Mobile app" data-t="o1">Mobile app</option><option value="Website" data-t="o2">Website</option><option value="Database" data-t="o3">Database solution</option><option value="UI/UX design" data-t="o4">UI/UX design</option><option value="Business software" data-t="o5">Business software</option><option value="IT & cloud" data-t="o6">IT & cloud services</option><option value="Other" data-t="o7">Other</option></select></label>
       </div>
-      <p class="err" id="err" role="alert"></p>
-      <button class="btn primary" id="send" type="submit" data-t="send">Send request</button>
+      <label class="f"><span><span data-t="fDesc">Project description</span> *</span><textarea id="desc" name="desc" maxlength="1800" aria-describedby="e-desc" required></textarea><small class="e" id="e-desc"></small></label>
+      <div class="row2">
+        <label class="f"><span><span data-t="fBudget">Budget range</span> <em data-t="opt">(optional)</em></span>
+          <select id="budget"><option value="Not sure" data-t="ns">Not sure yet</option><option value="Under $300" data-t="b1">Under $300</option><option value="$300–$800">$300 – $800</option><option value="$800–$2,000">$800 – $2,000</option><option value="Above $2,000" data-t="b4">Above $2,000</option></select></label>
+        <label class="f"><span data-t="fWhen">When do you need it?</span>
+          <select id="when"><option value="Not sure" data-t="ns">Not sure yet</option><option value="As soon as possible" data-t="w1">As soon as possible</option><option value="Within 1 month" data-t="w2">Within 1 month</option><option value="2–3 months" data-t="w3">2–3 months</option></select></label>
+      </div>
+      <button class="btn pri" id="send" type="submit"><span data-t="send">Send request</span><svg><use href="#i-arrow"/></svg></button>
+      <p class="small"><span data-t="privNote">We only use your details to reply to your request.</span> <a href="privacy.html" data-t="privLink">Privacy policy</a></p>
     </form>
-    <div class="done" id="done" hidden>
-      <h3 id="doneH"></h3><p id="doneP"></p>
-      <p><a class="btn primary" id="waDone" href="#" data-t="waSend">Send on WhatsApp</a></p>
+    <div class="res ok" id="ok" hidden tabindex="-1">
+      <div class="big"><svg><use href="#i-check"/></svg></div>
+      <h3 data-t="okH">Thank you! Your request was sent.</h3>
+      <p data-t="okP">We will contact you soon. For a faster reply, you can also send it to us on WhatsApp.</p>
+      <div class="acts"><a class="btn pri" id="waOk" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-t="waSend">Send on WhatsApp</span></a><button class="btn out" id="again" type="button" data-t="again">Send another request</button></div>
+    </div>
+    <div class="res bad" id="bad" hidden tabindex="-1">
+      <div class="big"><svg><use href="#i-alert"/></svg></div>
+      <h3 data-t="badH">Your request could not be sent.</h3>
+      <p data-t="badP">Please check your internet connection and try again, or send it on WhatsApp. Your details are already written in the message.</p>
+      <div class="acts"><button class="btn out" id="retry" type="button" data-t="retry">Try again</button><a class="btn pri" id="waBad" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-t="waSend">Send on WhatsApp</span></a></div>
     </div>
   </div>
 </div></section>
+</main>
 
-<footer><div class="wrap"><img class="fban" src="images/brand-footer-banner.jpg" alt="NexaStack. Build smarter. Grow faster." loading="lazy"></div><div class="wrap">
-  <a class="brand" href="#top" style="color:#fff"><img src="images/logo-n.png" alt="" width="54" height="30"><span><b>Nexa<i>Stack</i></b><small data-t="tagline2">SOFTWARE &amp; DIGITAL SOLUTIONS</small></span></a>
-  <div class="flinks"><a href="#top" data-t="fHome">Home</a><a href="#services" data-t="fSvc">Services</a><a href="#work" data-t="fWork">Our Work</a><a href="#about" data-t="fAbout">About</a><a href="#request" data-t="fContact">Contact</a></div>
-  <span data-t="loc2">Puntland, Somalia</span>
-</div>
-<div class="copy">© 2026 NexaStack · <span data-t="copy">Technology. Designed. Delivered.</span></div></footer>
+<dialog id="dlg" class="dlg" aria-labelledby="dlgT">
+  <div style="position:relative"><img id="dlgImg" alt="" width="1920" height="1200"><button class="x" id="dlgX" type="button" aria-label="Close">×</button></div>
+  <div class="bd">
+    <div><span class="cat" id="dlgC"></span><h3 id="dlgT"></h3><p id="dlgP"></p><div class="chips" id="dlgTech"></div></div>
+    <div><h3 style="font-size:16px;margin:4px 0 12px" data-t="feat">Main features</h3><ul id="dlgF"></ul>
+      <div class="act"><a class="btn pri" id="dlgGo" href="#contact" data-t="similar">Start a similar project</a></div></div>
+  </div>
+</dialog>
+
+<footer><div class="wrap">
+  <div class="fg">
+    <div><a class="brand" href="#home"><img src="images/logo-n.png" alt="" width="44" height="25"><b>Nexa<i>Stack</i></b></a>
+      <p data-t="fAbout">Software & digital solutions from Puntland, Somalia. Mobile apps, websites, databases and business systems.</p>
+      <p style="margin-top:12px;color:#cbd5e1;font-weight:500">Technology. Designed. Delivered.</p></div>
+    <div><h3 data-t="fNav">Navigate</h3><ul><li><a href="#services" data-t="nSvc">Services</a></li><li><a href="#work" data-t="nWork">Our Work</a></li><li><a href="#about" data-t="nAbout">About</a></li><li><a href="#technologies" data-t="nTech">Technologies</a></li><li><a href="#process" data-t="nProc">Process</a></li></ul></div>
+    <div><h3 data-t="nSvc">Services</h3><ul id="fSvc"></ul></div>
+    <div><h3 data-t="nContact">Contact</h3><ul>
+      <li><a id="waFoot" href="https://wa.me/252907981480" target="_blank" rel="noopener">WhatsApp: +252 90 798 1480</a></li>
+      <li><a href="mailto:abdiqanimuse124@gmail.com">abdiqanimuse124@gmail.com</a></li>
+      <li data-t="loc">Puntland, Somalia</li>
+      <li><a href="#contact" data-t="start">Start a Project</a></li></ul></div>
+  </div>
+  <div class="fb"><span>© 2026 NexaStack. <span data-t="rights">All rights reserved.</span></span><a href="privacy.html" data-t="privLink">Privacy policy</a></div>
+</div></footer>
 
 <script>
-{
+(() => {
+const $ = id => document.getElementById(id);
 const SB = 'https://ctyatncjbazwpnwmjfgf.supabase.co/rest/v1/app_requests';
 const KEY = 'sb_publishable_wYuO-W3s7jGF7du_CjGzuQ_ufYiJkp-';
 const WA = '252907981480';
-const $ = id => document.getElementById(id);
-const I = {
-  phone:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>',
-  web:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg>',
-  db:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>',
-  ux:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5 1-1.5 2-1.5h2a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2" fill="#1a6dff"/><circle cx="10" cy="7" r="1.2" fill="#1a6dff"/><circle cx="15" cy="7.5" r="1.2" fill="#1a6dff"/></svg>',
-  gear:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>',
-  cloud:'<svg viewBox="0 0 24 24" fill="none" stroke="#1a6dff" stroke-width="2"><path d="M7 18h10a4 4 0 0 0 .5-8 6 6 0 0 0-11.6 1.5A3.3 3.3 0 0 0 7 18z"/></svg>'
-};
-const SVC = [['phone','s1h','Mobile app development','s1p','Android apps on Google Play'],['web','s2h','Web development','s2p','Business websites and web apps'],
-  ['db','s3h','Database systems','s3p','Secure and reliable data'],['ux','s4h','UI/UX design','s4p','Beautiful, easy screens'],
-  ['gear','s5h','Business software','s5p','School, inventory and delivery systems'],['cloud','s6h','IT &amp; cloud services','s6p','Setup, hosting and support']];
-const BIG = {phone:'mobile-app-branding', web:'website-laptop-preview', db:'server-room'};
-$('svc').innerHTML = SVC.map(s => BIG[s[0]] ? `<article class="big"><img src="images/${BIG[s[0]]}.jpg" alt="" loading="lazy"><div class="ico">${I[s[0]]}</div><h3 data-t="${s[1]}">${s[2]}</h3><p data-t="${s[3]}">${s[4]}</p></article>` : `<article><div class="ico">${I[s[0]]}</div><h3 data-t="${s[1]}">${s[2]}</h3><p data-t="${s[3]}">${s[4]}</p></article>`).join('');
-const SHOT = {
-  house:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#cfe0ff"/><g transform="translate(95 14)"><rect width="110" height="190" rx="16" fill="#0b1630"/><rect x="6" y="8" width="98" height="176" rx="11" fill="#f4f7fd"/><rect x="6" y="8" width="98" height="40" rx="11" fill="#0b2a66"/><rect x="14" y="30" width="80" height="10" rx="5" fill="#2d4d8f"/><rect x="14" y="56" width="82" height="50" rx="8" fill="#9cc0ff"/><path d="M30 96l25-24 25 24z" fill="#fff"/><rect x="40" y="86" width="30" height="20" fill="#fff"/><rect x="14" y="112" width="50" height="6" rx="3" fill="#0b1630"/><rect x="72" y="112" width="24" height="6" rx="3" fill="#1a6dff"/><rect x="14" y="126" width="82" height="44" rx="8" fill="#b8d0ff"/></g></svg>',
-  moto:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#d7e6ff"/><g stroke="#fff" stroke-width="12"><path d="M0 60h300M0 140h300M80 0v200M210 0v200"/></g><path d="M40 170V140h170V40" stroke="#1a6dff" stroke-width="5" fill="none" stroke-dasharray="3 10" stroke-linecap="round"/><circle cx="80" cy="140" r="15" fill="#0b2a66"/><path d="M72 142h16M75 136l5 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="210" cy="40" r="11" fill="#1a6dff"/><circle cx="210" cy="40" r="4" fill="#fff"/></svg>',
-  school:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#cfe0ff"/><rect x="30" y="22" width="240" height="160" rx="10" fill="#fff"/><rect x="30" y="22" width="58" height="160" rx="10" fill="#0b2a66"/><g fill="#3f63a8"><rect x="40" y="40" width="38" height="6" rx="3"/><rect x="40" y="56" width="30" height="6" rx="3"/><rect x="40" y="72" width="34" height="6" rx="3"/></g><g fill="#e6efff"><rect x="100" y="36" width="156" height="18" rx="4"/><rect x="100" y="62" width="156" height="14" rx="4"/><rect x="100" y="82" width="156" height="14" rx="4"/><rect x="100" y="102" width="156" height="14" rx="4"/></g><g fill="#1a6dff"><rect x="224" y="65" width="26" height="8" rx="4"/><rect x="224" y="85" width="20" height="8" rx="4"/><rect x="224" y="105" width="24" height="8" rx="4"/></g><rect x="100" y="128" width="70" height="40" rx="6" fill="#e6efff"/><rect x="180" y="128" width="76" height="40" rx="6" fill="#e6efff"/></svg>',
-  dash:'<svg viewBox="0 0 300 200" preserveAspectRatio="xMidYMid slice"><rect width="300" height="200" fill="#d7e6ff"/><rect x="26" y="20" width="248" height="164" rx="10" fill="#fff"/><circle cx="80" cy="80" r="30" fill="none" stroke="#e6efff" stroke-width="12"/><circle cx="80" cy="80" r="30" fill="none" stroke="#1a6dff" stroke-width="12" stroke-dasharray="130 200" transform="rotate(-90 80 80)"/><g fill="#1a6dff"><rect x="140" y="90" width="16" height="30"/><rect x="164" y="70" width="16" height="50"/><rect x="188" y="56" width="16" height="64"/><rect x="212" y="80" width="16" height="40"/><rect x="236" y="46" width="16" height="74"/></g><g fill="#e6efff"><rect x="44" y="134" width="210" height="10" rx="5"/><rect x="44" y="152" width="160" height="10" rx="5"/></g></svg>'
-};
-const PIMG = {school:'school-dashboard', moto:'delivery-app', shop:'ecommerce-website'};
-const PORT = [['house','p1t','Mobile app','GuriPlus','p1','House rent app: search by city and price, photos, map, chat with the broker.'],
-  ['moto','p2t','Mobile app','Dalab Delivery','p2','Delivery app for shops and markets, with moto riders to the door.'],
-  ['school','p3t','Web app','School Management','p3','Attendance, marks and student reports for teachers.'],
-  ['shop','p4t','Website design','Online shop','p4','A sample design for shops that want to sell online.']];
-$('port').innerHTML = PORT.map(p => `<article class="pc"><div class="shot">${PIMG[p[0]] ? `<img src="images/${PIMG[p[0]]}.jpg" alt="" loading="lazy">` : SHOT[p[0]]}<span class="pill" data-t="${p[1]}">${p[2]}</span></div><div class="txt"><h3>${p[3]}</h3><p data-t="${p[4]}">${p[5]}</p></div></article>`).join('');
-const BEN = [['web','b1x','Innovative solutions'],['db','b2x','Secure and reliable'],['phone','b3x','Expert support'],['gear','b4x','Long-term partnership']];
-$('ben').innerHTML = BEN.map(b => `<div><span class="ico">${I[b[0]]}</span><span data-t="${b[1]}">${b[2]}</span></div>`).join('');
-const GETS = [['g1','Apps on Google Play'],['g2','Somali and English inside the app'],['g3','Your own admin to add and edit content'],['g4','Maps, photos, chat and notifications'],['g5','Hosting and monthly support']];
-$('gets').innerHTML = GETS.map(g => `<li><svg><use href="#chk"/></svg><span data-t="${g[0]}">${g[1]}</span></li>`).join('');
-const STEPS = [['t1h','Tell us your idea','t1p','Fill in the form or send a WhatsApp message.'],['t2h','We agree','t2p','Features, price and time in a simple agreement.'],
-  ['t3h','We build, you test','t3p','Try the app on your own phone while we build it.'],['t4h','Launch and support','t4p','Published, with fixes and updates every month.']];
-$('steps').innerHTML = STEPS.map((s, i) => `<div class="step"><div class="n">${i + 1}</div><h3 data-t="${s[0]}">${s[1]}</h3><p data-t="${s[2]}">${s[3]}</p></div>`).join('');
-// language
-const SO = {
-  tagline:'SOFTWARE IYO XALAL DIJITAAL', tagline2:'SOFTWARE IYO XALAL DIJITAAL', nHome:'Bogga hore', nSvc:'Adeegyada', nWork:'Shaqooyinka', nAbout:'Nagu saabsan', nContact:'Xiriir', quote:'Codso qiime',
-  h1a:'Tiknoolajiyad. La naqshadeeyay.', h1b:'La keenay.', lead:'Waxaan dhisnaa app-yo casri ah, websites iyo database-yo la isku halleyn karo si ganacsigaagu u koro, Af-Soomaali iyo Ingiriisi.',
-  start:'Bilow mashruucaaga', wa:'WhatsApp noogu soo qor', st1:'Android & Web', st1s:'App-yo iyo websites', st2s:'Laba luqadood', st3:'Degdeg', st3s:'Keenis iyo taageero', slogan:'Si caqli leh u dhis.<br>Si dhakhso ah u kor.',
-  kSvc:'Adeegyadayada', svcH:'Xalal dijitaal oo dhammaystiran', svcP:'Fikradda ilaa bilaabidda, waan dhisnaa waana daryeelnaa software-kaaga.',
-  s1h:'Dhisidda app-yada', s1p:'App-yo Android ah oo ku jira Google Play', s2h:'Dhisidda websites', s2p:'Websites ganacsi iyo web app-yo', s3h:'Nidaamyada database', s3p:'Xog ammaan ah oo la isku halleyn karo', s4h:'Naqshadda UI/UX', s4p:'Shaashado qurux badan oo fudud', s5h:'Software ganacsi', s5p:'Nidaamyada dugsiga, bakhaarka iyo gaarsiinta', s6h:'IT iyo adeegyada cloud', s6p:'Dejin, martigelin iyo taageero',
-  kWork:'Shaqooyinkayaga', workH:'Mashaariicda aan dhisnay', workP:'Xalal dhab ah oo loogu talagalay ganacsiyada Soomaaliya.', p1t:'App mobile', p2t:'App mobile', p3t:'Web app',
-  p1:'App kirada guryaha: ku raadi magaalo iyo qiime, sawirro, khariidad, la sheekayso dulaalka.', p2:'App gaarsiin oo dukaamada iyo suuqyada ah, mooto ayaa albaabka u keenta.', p3:'Xaadiriska, buundooyinka iyo warbixinnada ardayda ee macallimiinta.', 
-  kAbout:'Ku saabsan NexaStack', aboutH:'Lammaanahaaga tiknoolajiyadda ee la isku halleyn karo', aboutP:'NexaStack waa istuudiyo software oo ku yaal Puntland, Soomaaliya. Waxaan dadka, dugsiyada iyo ganacsiyada ka caawinaa app-yo, websites iyo database-yo loogu talagalay habka ay u shaqeeyaan, Af-Soomaali iyo Ingiriisi.',
-  g1:'App-yo ku jira Google Play', g2:'Af-Soomaali iyo Ingiriisi gudaha app-ka', g3:'Maamul kuu gaar ah oo aad wax ku darto oo aad wax ka beddesho', g4:'Khariidad, sawirro, wada-sheekeysi iyo ogeysiisyo', g5:'Martigelin iyo taageero bille ah',
-  kHow:'Sida ay u shaqeyso', t1h:'Fikraddaada noo sheeg', t1p:'Buuxi foomka ama WhatsApp noogu soo dir.', t2h:'Waan isku raacnaa', t2p:'Waxyaabaha, qiimaha iyo waqtiga oo heshiis fudud ku qoran.', t3h:'Annagu waan dhisaynaa, adiguna waad tijaabinaysaa', t3p:'App-ka ku tijaabi taleefankaaga inta aan dhisayno.', t4h:'Bilaabid iyo taageero', t4p:'Waa la soo saaray, bil kasta waa la hagaajiyaa lana cusboonaysiiyaa.',
-  kReq:'Diyaar ma u tahay?', reqH:'Aan wax weyn wada dhisno!', reqP:'Fikraddaada nooga warran. Waxaan kula soo xiriiri doonnaa WhatsApp ama taleefan, la-tashi bilaash ah.', loc:'Puntland, Soomaaliya', loc2:'Puntland, Soomaaliya',
-  fName:'Magacaaga', fPhone:'Taleefan ama WhatsApp', fType:'Maxaad u baahan tahay?', o1:'App mobile', o2:'Website', o3:'Database ama nidaam', o4:'Nidaam dugsi', o5:'App gaarsiin', o6:'Kale',
-  fDesc:'Sharax mashruucaaga', fBudget:'Miisaaniyadda', optional:'(ikhtiyaari)', ns:'Ma hubo', ns2:'Ma hubo', b1:'Ka yar $300', b4:'Ka badan $2,000', fWhen:'Goorma ayaad u baahan tahay?', t1:'Sida ugu dhakhsaha badan', t2:'Hal bil gudaheed', t3:'2–3 bilood',
-  send:'Dir codsiga', waSend:'Ku dir WhatsApp', fHome:'Bogga hore', fSvc:'Adeegyada', fWork:'Shaqooyinka', fAbout:'Nagu saabsan', fContact:'Xiriir', copy:'Tiknoolajiyad. La naqshadeeyay. La keenay.', kTech:'Tiknoolajiyadda', techH:'Qalabka casriga ah ee aan wax ku dhisno', techP:'React, Expo iyo JavaScript ayaan app-yada iyo websites-ka ku dhisnaa. Python, Firebase, Supabase iyo PostgreSQL ayaan xogta u isticmaalnaa. GitHub iyo server-yada Linux ayaan ku soo saarnaa kuna maamulnaa.', b1x:'Xalal hal-abuur leh', b2x:'Ammaan oo la isku halleyn karo', b3x:'Taageero khibrad leh', b4x:'Iskaashi muddo dheer ah', p4t:'Naqshad website', p4:'Naqshad tusaale ah oo loogu talagalay dukaamada doonaya inay online wax ku iibiyaan.'
-};
-const HTMLKEYS = new Set(['slogan']);
-const MSG = {
-  en:{name:'Please enter your name.', phone:'Please enter a valid phone number.', desc:'Please describe your project.', sending:'Sending…', ph:'What should people be able to do?',
-      okH:'Thank you! Your request was sent.', okP:'We will contact you soon. You can also send it on WhatsApp to reach us faster.',
-      failH:'Your request could not be sent from here.', failP:'Please send it on WhatsApp instead. Your details are already written in the message.', hello:'Hello NexaStack, I would like to start a project.'},
-  so:{name:'Fadlan geli magacaaga.', phone:'Fadlan geli lambar taleefan oo sax ah.', desc:'Fadlan sharax mashruucaaga.', sending:'Waa la dirayaa…', ph:'Maxay dadku ku samayn karaan?',
-      okH:'Mahadsanid! Codsigaaga waa la diray.', okP:'Dhawaan ayaan kula soo xiriiri doonnaa. Waxaad sidoo kale WhatsApp ugu diri kartaa si aad noogu dhakhso.',
-      failH:'Codsiga halkan lagama diri karo.', failP:'Fadlan WhatsApp ku dir. Faahfaahintaadu horey ayay fariinta ugu qoran tahay.', hello:'Asc NexaStack, waxaan rabaa inaan bilaabo mashruuc.'}
-};
-const EN = {};
-document.querySelectorAll('[data-t]').forEach(el => { EN[el.dataset.t] = HTMLKEYS.has(el.dataset.t) ? el.innerHTML : el.textContent; });
 let lang = 'en';
+const L = (en, so) => lang === 'so' && so ? so : en;
+
+/* icons for services and values */
+const I = {
+  phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>',
+  web:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="2.5" y="4" width="19" height="14" rx="2"/><path d="M2.5 8h19M8 21h8"/></svg>',
+  db:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5v13c0 1.7 3.6 3 8 3s8-1.3 8-3v-13M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>',
+  ui:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 9h18M9 21V9"/></svg>',
+  biz:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8.5 7V5a1.5 1.5 0 0 1 1.5-1.5h4A1.5 1.5 0 0 1 15.5 5v2M3 12.5h18"/></svg>',
+  cloud:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M7 18.5a4.5 4.5 0 0 1-.5-9 6 6 0 0 1 11.6 1.6A3.8 3.8 0 0 1 17.5 18.5z"/></svg>',
+  bulb:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg>',
+  shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6z"/><path d="m9 12 2 2 4-4"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1-4.5-4.3 6.1-.8z"/></svg>',
+  eye:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+  user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>'
+};
+
+/* SERVICES: [icon, key, title, text, form type, included items] */
+const SVC = [
+  ['phone','s1','Mobile App Development','Android and iOS applications built around real user needs.','Mobile app',['Android and iOS apps (Expo / React Native)','Login, maps, photos, chat and notifications','Publishing to Google Play and the App Store']],
+  ['web','s2','Web Development','Business websites, web applications, portals, and online platforms.','Website',['Company websites and landing pages','Web apps, portals and online shops','Fast, mobile-friendly and easy to update']],
+  ['db','s3','Database Solutions','Secure data storage, management systems, and database design.','Database',['Database design (PostgreSQL / Supabase)','Secure user access and backups','Moving data from Excel or paper']],
+  ['ui','s4','UI/UX Design','User-friendly, modern, and intuitive interfaces.','UI/UX design',['Screen designs before any code is written','Clear flows that new users understand','Somali and English layouts']],
+  ['biz','s5','Business Software','School systems, inventory, delivery, management, and custom business applications.','Business software',['School, inventory and delivery systems','Reports, dashboards and printing','Built around how your team already works']],
+  ['cloud','s6','IT & Cloud Services','Deployment, hosting, cloud infrastructure, technical support, and consulting.','IT & cloud',['Hosting and deployment of your app or site','Domains, email and cloud setup','Monthly support and updates']]
+];
+
+/* PROJECTS: [image, key, category, title, problem, tech, features] */
+const PROJ = [
+  ['school-management','p1','Web application','School Management System','Replaces paper registers and Excel sheets with one place for students, attendance, exams and fees.',['React','Node.js','PostgreSQL'],['Student and class records','Daily attendance by class','Exam marks, grades and report cards','Fee tracking and reminders']],
+  ['delivery-app','p2','Mobile application','Food Delivery Application','Lets customers order from restaurants and shops, pay with EVC Plus or cash, and track the rider live.',['React Native','Expo','Supabase'],['Restaurants, groceries and pharmacy','Cart and EVC Plus / cash payment','Live order and rider tracking','Shop and rider apps for orders']],
+  ['inventory-system','p3','Business software','Inventory Management System','Shows exactly what is in stock, what is running low and what needs to be reordered, across warehouses.',['React','Supabase','PostgreSQL'],['Products with SKU and categories','Stock in and stock out records','Low-stock and out-of-stock alerts','Supplier and purchase orders']],
+  ['ecommerce-project','p4','Website','E-commerce Website','Gives a shop an online store where customers browse products, add to cart and pay with local mobile money.',['Next.js','Supabase'],['Product catalogue and search','Cart, deals and saved items','EVC Plus, Zaad or cash payment','Admin panel for products and orders']],
+  ['business-dashboard','p5','Dashboard','Business Dashboard','Brings sales, orders and expenses from every branch into one clear view for the owner.',['React','Python','PostgreSQL'],['Revenue and orders over time','Sales by branch','Targets and monthly goals','Downloadable reports']],
+  ['rental-management','p6','Custom system','Custom Management System','A rental management system for houses and shops: listings, tenants, viewings and rent payments in one place.',['React','Supabase'],['House listings with status','Tenants and rent payments','Late payment reminders','Viewing calendar']]
+];
+
+/* TECHNOLOGIES (edit status: 'use' = in use, 'learn' = learning) */
+const LOGO = {"react":["React","61DAFB","M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"],"expo":["Expo","1C2024","M0 20.084c.043.53.23 1.063.718 1.778.58.849 1.576 1.315 2.303.567.49-.505 5.794-9.776 8.35-13.29a.761.761 0 011.248 0c2.556 3.514 7.86 12.785 8.35 13.29.727.748 1.723.282 2.303-.567.57-.835.728-1.42.728-2.046 0-.426-8.26-15.798-9.092-17.078-.8-1.23-1.044-1.498-2.397-1.542h-1.032c-1.353.044-1.597.311-2.398 1.542C8.267 3.991.33 18.758 0 19.77Z"],"js":["JavaScript","F7DF1E","M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"],"ts":["TypeScript","3178C6","M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"],"next":["Next.js","000000","M18.665 21.978C16.758 23.255 14.465 24 12 24 5.377 24 0 18.623 0 12S5.377 0 12 0s12 5.377 12 12c0 3.583-1.574 6.801-4.067 9.001L9.219 7.2H7.2v9.596h1.615V9.251l9.85 12.727Zm-3.332-8.533 1.6 2.061V7.2h-1.6v6.245Z"],"node":["Node.js","5FA04E","M11.998,24c-0.321,0-0.641-0.084-0.922-0.247l-2.936-1.737c-0.438-0.245-0.224-0.332-0.08-0.383 c0.585-0.203,0.703-0.25,1.328-0.604c0.065-0.037,0.151-0.023,0.218,0.017l2.256,1.339c0.082,0.045,0.197,0.045,0.272,0l8.795-5.076 c0.082-0.047,0.134-0.141,0.134-0.238V6.921c0-0.099-0.053-0.192-0.137-0.242l-8.791-5.072c-0.081-0.047-0.189-0.047-0.271,0 L3.075,6.68C2.99,6.729,2.936,6.825,2.936,6.921v10.15c0,0.097,0.054,0.189,0.139,0.235l2.409,1.392 c1.307,0.654,2.108-0.116,2.108-0.89V7.787c0-0.142,0.114-0.253,0.256-0.253h1.115c0.139,0,0.255,0.112,0.255,0.253v10.021 c0,1.745-0.95,2.745-2.604,2.745c-0.508,0-0.909,0-2.026-0.551L2.28,18.675c-0.57-0.329-0.922-0.945-0.922-1.604V6.921 c0-0.659,0.353-1.275,0.922-1.603l8.795-5.082c0.557-0.315,1.296-0.315,1.848,0l8.794,5.082c0.57,0.329,0.924,0.944,0.924,1.603 v10.15c0,0.659-0.354,1.273-0.924,1.604l-8.794,5.078C12.643,23.916,12.324,24,11.998,24z M19.099,13.993 c0-1.9-1.284-2.406-3.987-2.763c-2.731-0.361-3.009-0.548-3.009-1.187c0-0.528,0.235-1.233,2.258-1.233 c1.807,0,2.473,0.389,2.747,1.607c0.024,0.115,0.129,0.199,0.247,0.199h1.141c0.071,0,0.138-0.031,0.186-0.081 c0.048-0.054,0.074-0.123,0.067-0.196c-0.177-2.098-1.571-3.076-4.388-3.076c-2.508,0-4.004,1.058-4.004,2.833 c0,1.925,1.488,2.457,3.895,2.695c2.88,0.282,3.103,0.703,3.103,1.269c0,0.983-0.789,1.402-2.642,1.402 c-2.327,0-2.839-0.584-3.011-1.742c-0.02-0.124-0.126-0.215-0.253-0.215h-1.137c-0.141,0-0.254,0.112-0.254,0.253 c0,1.482,0.806,3.248,4.655,3.248C17.501,17.007,19.099,15.91,19.099,13.993z"],"python":["Python","3776AB","M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095m9.656 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088"],"pg":["PostgreSQL","4169E1","M23.5594 14.7228a.5269.5269 0 0 0-.0563-.1191c-.139-.2632-.4768-.3418-1.0074-.2321-1.6533.3411-2.2935.1312-2.5256-.0191 1.342-2.0482 2.445-4.522 3.0411-6.8297.2714-1.0507.7982-3.5237.1222-4.7316a1.5641 1.5641 0 0 0-.1509-.235C21.6931.9086 19.8007.0248 17.5099.0005c-1.4947-.0158-2.7705.3461-3.1161.4794a9.449 9.449 0 0 0-.5159-.0816 8.044 8.044 0 0 0-1.3114-.1278c-1.1822-.0184-2.2038.2642-3.0498.8406-.8573-.3211-4.7888-1.645-7.2219.0788C.9359 2.1526.3086 3.8733.4302 6.3043c.0409.818.5069 3.334 1.2423 5.7436.4598 1.5065.9387 2.7019 1.4334 3.582.553.9942 1.1259 1.5933 1.7143 1.7895.4474.1491 1.1327.1441 1.8581-.7279.8012-.9635 1.5903-1.8258 1.9446-2.2069.4351.2355.9064.3625 1.39.3772a.0569.0569 0 0 0 .0004.0041 11.0312 11.0312 0 0 0-.2472.3054c-.3389.4302-.4094.5197-1.5002.7443-.3102.064-1.1344.2339-1.1464.8115-.0025.1224.0329.2309.0919.3268.2269.4231.9216.6097 1.015.6331 1.3345.3335 2.5044.092 3.3714-.6787-.017 2.231.0775 4.4174.3454 5.0874.2212.5529.7618 1.9045 2.4692 1.9043.2505 0 .5263-.0291.8296-.0941 1.7819-.3821 2.5557-1.1696 2.855-2.9059.1503-.8707.4016-2.8753.5388-4.1012.0169-.0703.0357-.1207.057-.1362.0007-.0005.0697-.0471.4272.0307a.3673.3673 0 0 0 .0443.0068l.2539.0223.0149.001c.8468.0384 1.9114-.1426 2.5312-.4308.6438-.2988 1.8057-1.0323 1.5951-1.6698zM2.371 11.8765c-.7435-2.4358-1.1779-4.8851-1.2123-5.5719-.1086-2.1714.4171-3.6829 1.5623-4.4927 1.8367-1.2986 4.8398-.5408 6.108-.13-.0032.0032-.0066.0061-.0098.0094-2.0238 2.044-1.9758 5.536-1.9708 5.7495-.0002.0823.0066.1989.0162.3593.0348.5873.0996 1.6804-.0735 2.9184-.1609 1.1504.1937 2.2764.9728 3.0892.0806.0841.1648.1631.2518.2374-.3468.3714-1.1004 1.1926-1.9025 2.1576-.5677.6825-.9597.5517-1.0886.5087-.3919-.1307-.813-.5871-1.2381-1.3223-.4796-.839-.9635-2.0317-1.4155-3.5126zm6.0072 5.0871c-.1711-.0428-.3271-.1132-.4322-.1772.0889-.0394.2374-.0902.4833-.1409 1.2833-.2641 1.4815-.4506 1.9143-1.0002.0992-.126.2116-.2687.3673-.4426a.3549.3549 0 0 0 .0737-.1298c.1708-.1513.2724-.1099.4369-.0417.156.0646.3078.26.3695.4752.0291.1016.0619.2945-.0452.4444-.9043 1.2658-2.2216 1.2494-3.1676 1.0128zm2.094-3.988-.0525.141c-.133.3566-.2567.6881-.3334 1.003-.6674-.0021-1.3168-.2872-1.8105-.8024-.6279-.6551-.9131-1.5664-.7825-2.5004.1828-1.3079.1153-2.4468.079-3.0586-.005-.0857-.0095-.1607-.0122-.2199.2957-.2621 1.6659-.9962 2.6429-.7724.4459.1022.7176.4057.8305.928.5846 2.7038.0774 3.8307-.3302 4.7363-.084.1866-.1633.3629-.2311.5454zm7.3637 4.5725c-.0169.1768-.0358.376-.0618.5959l-.146.4383a.3547.3547 0 0 0-.0182.1077c-.0059.4747-.054.6489-.115.8693-.0634.2292-.1353.4891-.1794 1.0575-.11 1.4143-.8782 2.2267-2.4172 2.5565-1.5155.3251-1.7843-.4968-2.0212-1.2217a6.5824 6.5824 0 0 0-.0769-.2266c-.2154-.5858-.1911-1.4119-.1574-2.5551.0165-.5612-.0249-1.9013-.3302-2.6462.0044-.2932.0106-.5909.019-.8918a.3529.3529 0 0 0-.0153-.1126 1.4927 1.4927 0 0 0-.0439-.208c-.1226-.4283-.4213-.7866-.7797-.9351-.1424-.059-.4038-.1672-.7178-.0869.067-.276.1831-.5875.309-.9249l.0529-.142c.0595-.16.134-.3257.213-.5012.4265-.9476 1.0106-2.2453.3766-5.1772-.2374-1.0981-1.0304-1.6343-2.2324-1.5098-.7207.0746-1.3799.3654-1.7088.5321a5.6716 5.6716 0 0 0-.1958.1041c.0918-1.1064.4386-3.1741 1.7357-4.4823a4.0306 4.0306 0 0 1 .3033-.276.3532.3532 0 0 0 .1447-.0644c.7524-.5706 1.6945-.8506 2.802-.8325.4091.0067.8017.0339 1.1742.081 1.939.3544 3.2439 1.4468 4.0359 2.3827.8143.9623 1.2552 1.9315 1.4312 2.4543-1.3232-.1346-2.2234.1268-2.6797.779-.9926 1.4189.543 4.1729 1.2811 5.4964.1353.2426.2522.4522.2889.5413.2403.5825.5515.9713.7787 1.2552.0696.087.1372.1714.1885.245-.4008.1155-1.1208.3825-1.0552 1.717-.0123.1563-.0423.4469-.0834.8148-.0461.2077-.0702.4603-.0994.7662zm.8905-1.6211c-.0405-.8316.2691-.9185.5967-1.0105a2.8566 2.8566 0 0 0 .135-.0406 1.202 1.202 0 0 0 .1342.103c.5703.3765 1.5823.4213 3.0068.1344-.2016.1769-.5189.3994-.9533.6011-.4098.1903-1.0957.333-1.7473.3636-.7197.0336-1.0859-.0807-1.1721-.151zm.5695-9.2712c-.0059.3508-.0542.6692-.1054 1.0017-.055.3576-.112.7274-.1264 1.1762-.0142.4368.0404.8909.0932 1.3301.1066.887.216 1.8003-.2075 2.7014a3.5272 3.5272 0 0 1-.1876-.3856c-.0527-.1276-.1669-.3326-.3251-.6162-.6156-1.1041-2.0574-3.6896-1.3193-4.7446.3795-.5427 1.3408-.5661 2.1781-.463zm.2284 7.0137a12.3762 12.3762 0 0 0-.0853-.1074l-.0355-.0444c.7262-1.1995.5842-2.3862.4578-3.4385-.0519-.4318-.1009-.8396-.0885-1.2226.0129-.4061.0666-.7543.1185-1.0911.0639-.415.1288-.8443.1109-1.3505.0134-.0531.0188-.1158.0118-.1902-.0457-.4855-.5999-1.938-1.7294-3.253-.6076-.7073-1.4896-1.4972-2.6889-2.0395.5251-.1066 1.2328-.2035 2.0244-.1859 2.0515.0456 3.6746.8135 4.8242 2.2824a.908.908 0 0 1 .0667.1002c.7231 1.3556-.2762 6.2751-2.9867 10.5405zm-8.8166-6.1162c-.025.1794-.3089.4225-.6211.4225a.5821.5821 0 0 1-.0809-.0056c-.1873-.026-.3765-.144-.5059-.3156-.0458-.0605-.1203-.178-.1055-.2844.0055-.0401.0261-.0985.0925-.1488.1182-.0894.3518-.1226.6096-.0867.3163.0441.6426.1938.6113.4186zm7.9305-.4114c.0111.0792-.049.201-.1531.3102-.0683.0717-.212.1961-.4079.2232a.5456.5456 0 0 1-.075.0052c-.2935 0-.5414-.2344-.5607-.3717-.024-.1765.2641-.3106.5611-.352.297-.0414.6111.0088.6356.1851z"],"supabase":["Supabase","3FCF8E","M11.9 1.036c-.015-.986-1.26-1.41-1.874-.637L.764 12.05C-.33 13.427.65 15.455 2.409 15.455h9.579l.113 7.51c.014.985 1.259 1.408 1.873.636l9.262-11.653c1.093-1.375.113-3.403-1.645-3.403h-9.642z"],"firebase":["Firebase","DD2C00","M19.455 8.369c-.538-.748-1.778-2.285-3.681-4.569-.826-.991-1.535-1.832-1.884-2.245a146 146 0 0 0-.488-.576l-.207-.245-.113-.133-.022-.032-.01-.005L12.57 0l-.609.488c-1.555 1.246-2.828 2.851-3.681 4.64-.523 1.064-.864 2.105-1.043 3.176-.047.241-.088.489-.121.738-.209-.017-.421-.028-.632-.033-.018-.001-.035-.002-.059-.003a7.46 7.46 0 0 0-2.28.274l-.317.089-.163.286c-.765 1.342-1.198 2.869-1.252 4.416-.07 2.01.477 3.954 1.583 5.625 1.082 1.633 2.61 2.882 4.42 3.611l.236.095.071.025.003-.001a9.59 9.59 0 0 0 2.941.568q.171.006.342.006c1.273 0 2.513-.249 3.69-.742l.008.004.313-.145a9.63 9.63 0 0 0 3.927-3.335c1.01-1.49 1.577-3.234 1.641-5.042.075-2.161-.643-4.304-2.133-6.371m-7.083 6.695c.328 1.244.264 2.44-.191 3.558-1.135-1.12-1.967-2.352-2.475-3.665-.543-1.404-.87-2.74-.974-3.975.48.157.922.366 1.315.622 1.132.737 1.914 1.902 2.325 3.461zm.207 6.022c.482.368.99.712 1.513 1.028-.771.21-1.565.302-2.369.273a8 8 0 0 1-.373-.022c.458-.394.869-.823 1.228-1.279zm1.347-6.431c-.516-1.957-1.527-3.437-3.002-4.398-.647-.421-1.385-.741-2.194-.95.011-.134.026-.268.043-.4.014-.113.03-.216.046-.313.133-.689.332-1.37.589-2.025.099-.25.206-.499.321-.74l.004-.008c.177-.358.376-.719.61-1.105l.092-.152-.003-.001c.544-.851 1.197-1.627 1.942-2.311l.288.341c.672.796 1.304 1.548 1.878 2.237 1.291 1.549 2.966 3.583 3.612 4.48 1.277 1.771 1.893 3.579 1.83 5.375-.049 1.395-.461 2.755-1.195 3.933-.694 1.116-1.661 2.05-2.8 2.708-.636-.318-1.559-.839-2.539-1.599.79-1.575.952-3.28.479-5.072zm-2.575 5.397c-.725.939-1.587 1.55-2.09 1.856-.081-.029-.163-.06-.243-.093l-.065-.026c-1.49-.616-2.747-1.656-3.635-3.01-.907-1.384-1.356-2.993-1.298-4.653.041-1.19.338-2.327.882-3.379.316-.07.638-.114.96-.131l.084-.002c.162-.003.324-.003.478 0 .227.011.454.035.677.07.073 1.513.445 3.145 1.105 4.852.637 1.644 1.694 3.162 3.144 4.515z"],"git":["Git","F03C2E","M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"],"github":["GitHub","181717","M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"],"linux":["Linux","FCC624","M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139zm.529 3.405h.013c.213 0 .396.062.584.198.19.135.33.332.438.533.105.259.158.459.166.724 0-.02.006-.04.006-.06v.105a.086.086 0 01-.004-.021l-.004-.024a1.807 1.807 0 01-.15.706.953.953 0 01-.213.335.71.71 0 00-.088-.042c-.104-.045-.198-.064-.284-.133a1.312 1.312 0 00-.22-.066c.05-.06.146-.133.183-.198.053-.128.082-.264.088-.402v-.02a1.21 1.21 0 00-.061-.4c-.045-.134-.101-.2-.183-.333-.084-.066-.167-.132-.267-.132h-.016c-.093 0-.176.03-.262.132a.8.8 0 00-.205.334 1.18 1.18 0 00-.09.4v.019c.002.089.008.179.02.267-.193-.067-.438-.135-.607-.202a1.635 1.635 0 01-.018-.2v-.02a1.772 1.772 0 01.15-.768c.082-.22.232-.406.43-.533a.985.985 0 01.594-.2zm-2.962.059h.036c.142 0 .27.048.399.135.146.129.264.288.344.465.09.199.14.4.153.667v.004c.007.134.006.2-.002.266v.08c-.03.007-.056.018-.083.024-.152.055-.274.135-.393.2.012-.09.013-.18.003-.267v-.015c-.012-.133-.04-.2-.082-.333a.613.613 0 00-.166-.267.248.248 0 00-.183-.064h-.021c-.071.006-.13.04-.186.132a.552.552 0 00-.12.27.944.944 0 00-.023.33v.015c.012.135.037.2.08.334.046.134.098.2.166.268.01.009.02.018.034.024-.07.057-.117.07-.176.136a.304.304 0 01-.131.068 2.62 2.62 0 01-.275-.402 1.772 1.772 0 01-.155-.667 1.759 1.759 0 01.08-.668 1.43 1.43 0 01.283-.535c.128-.133.26-.2.418-.2zm1.37 1.706c.332 0 .733.065 1.216.399.293.2.523.269 1.052.468h.003c.255.136.405.266.478.399v-.131a.571.571 0 01.016.47c-.123.31-.516.643-1.063.842v.002c-.268.135-.501.333-.775.465-.276.135-.588.292-1.012.267a1.139 1.139 0 01-.448-.067 3.566 3.566 0 01-.322-.198c-.195-.135-.363-.332-.612-.465v-.005h-.005c-.4-.246-.616-.512-.686-.71-.07-.268-.005-.47.193-.6.224-.135.38-.271.483-.336.104-.074.143-.102.176-.131h.002v-.003c.169-.202.436-.47.839-.601.139-.036.294-.065.466-.065zm2.8 2.142c.358 1.417 1.196 3.475 1.735 4.473.286.534.855 1.659 1.102 3.024.156-.005.33.018.513.064.646-1.671-.546-3.467-1.089-3.966-.22-.2-.232-.335-.123-.335.59.534 1.365 1.572 1.646 2.757.13.535.16 1.104.021 1.67.067.028.135.06.205.067 1.032.534 1.413.938 1.23 1.537v-.043c-.06-.003-.12 0-.18 0h-.016c.151-.467-.182-.825-1.065-1.224-.915-.4-1.646-.336-1.77.465-.008.043-.013.066-.018.135-.068.023-.139.053-.209.064-.43.268-.662.669-.793 1.187-.13.533-.17 1.156-.205 1.869v.003c-.02.334-.17.838-.319 1.35-1.5 1.072-3.58 1.538-5.348.334a2.645 2.645 0 00-.402-.533 1.45 1.45 0 00-.275-.333c.182 0 .338-.03.465-.067a.615.615 0 00.314-.334c.108-.267 0-.697-.345-1.163-.345-.467-.931-.995-1.788-1.521-.63-.4-.986-.87-1.15-1.396-.165-.534-.143-1.085-.015-1.645.245-1.07.873-2.11 1.274-2.763.107-.065.037.135-.408.974-.396.751-1.14 2.497-.122 3.854a8.123 8.123 0 01.647-2.876c.564-1.278 1.743-3.504 1.836-5.268.048.036.217.135.289.202.218.133.38.333.59.465.21.201.477.335.876.335.039.003.075.006.11.006.412 0 .73-.134.997-.268.29-.134.52-.334.74-.4h.005c.467-.135.835-.402 1.044-.7zm2.185 8.958c.037.6.343 1.245.882 1.377.588.134 1.434-.333 1.791-.765l.211-.01c.315-.007.577.01.847.268l.003.003c.208.199.305.53.391.876.085.4.154.78.409 1.066.486.527.645.906.636 1.14l.003-.007v.018l-.003-.012c-.015.262-.185.396-.498.595-.63.401-1.746.712-2.457 1.57-.618.737-1.37 1.14-2.036 1.191-.664.053-1.237-.2-1.574-.898l-.005-.003c-.21-.4-.12-1.025.056-1.69.176-.668.428-1.344.463-1.897.037-.714.076-1.335.195-1.814.12-.465.308-.797.641-.984l.045-.022zm-10.814.049h.01c.053 0 .105.005.157.014.376.055.706.333 1.023.752l.91 1.664.003.003c.243.533.754 1.064 1.189 1.637.434.598.77 1.131.729 1.57v.006c-.057.744-.48 1.148-1.125 1.294-.645.135-1.52.002-2.395-.464-.968-.536-2.118-.469-2.857-.602-.369-.066-.61-.2-.723-.4-.11-.2-.113-.602.123-1.23v-.004l.002-.003c.117-.334.03-.752-.027-1.118-.055-.401-.083-.71.043-.94.16-.334.396-.4.69-.533.294-.135.64-.202.915-.47h.002v-.002c.256-.268.445-.601.668-.838.19-.201.38-.336.663-.336zm7.159-9.074c-.435.201-.945.535-1.488.535-.542 0-.97-.267-1.28-.466-.154-.134-.28-.268-.373-.335-.164-.134-.144-.333-.074-.333.109.016.129.134.199.2.096.066.215.2.36.333.292.2.68.467 1.167.467.485 0 1.053-.267 1.398-.466.195-.135.445-.334.648-.467.156-.136.149-.267.279-.267.128.016.034.134-.147.332a8.097 8.097 0 01-.69.468zm-1.082-1.583V5.64c-.006-.02.013-.042.029-.05.074-.043.18-.027.26.004.063 0 .16.067.15.135-.006.049-.085.066-.135.066-.055 0-.092-.043-.141-.068-.052-.018-.146-.008-.163-.065zm-.551 0c-.02.058-.113.049-.166.066-.047.025-.086.068-.14.068-.05 0-.13-.02-.136-.068-.01-.066.088-.133.15-.133.08-.031.184-.047.259-.005.019.009.036.03.03.05v.02h.003z"],"render":["Render","000000","M18.263.007c-3.121-.147-5.744 2.109-6.192 5.082-.018.138-.045.272-.067.405-.696 3.703-3.936 6.507-7.827 6.507-1.388 0-2.691-.356-3.825-.979a.2024.2024 0 0 0-.302.178V24H12v-8.999c0-1.656 1.338-3 2.987-3h2.988c3.382 0 6.103-2.817 5.97-6.244-.12-3.084-2.61-5.603-5.682-5.75"]};
+const TECH = [
+  ['Frontend','tf',[['react','React','use'],['js','JavaScript','use'],['ts','TypeScript','learn'],['next','Next.js','learn']]],
+  ['Mobile Development','tm',[['react','React Native','use'],['expo','Expo','use']]],
+  ['Backend','tb',[['node','Node.js','use'],['python','Python','use']]],
+  ['Database','td',[['pg','PostgreSQL','use'],['supabase','Supabase','use'],['firebase','Firebase','learn']]],
+  ['Tools & Infrastructure','ti',[['git','Git','use'],['github','GitHub','use'],['linux','Linux','use'],['render','Render','use']]]
+];
+
+const VALUES = [['bulb','v1','Innovation','We look for simple, modern ways to solve old problems.'],['shield','v2','Reliability','Software that keeps working, with backups and support.'],['star','v3','Quality','Clean code, careful testing and attention to detail.'],['eye','v4','Transparency','Clear prices, timelines and progress. No surprises.'],['user','v5','Customer-focused','We build around your users and the way you work.']];
+const APPROACH = [['ap1','Start small','We launch the most useful version first, then improve it with your feedback.'],['ap2','Build with you','You test the app on your own phone while we build it.'],['ap3','Stay with you','After launch we host, fix and update your software.']];
+const STEPS = [['Discovery','Understand your needs and goals.'],['Planning','Plan the features and architecture.'],['Design','Create the screens and user experience.'],['Development','Build the actual product.'],['Testing','Test everything and fix problems.'],['Deployment','Launch on the web or app stores.'],['Support','Maintain and improve it over time.']];
+
+const SO = {
+  nHome:'Bogga hore', nSvc:'Adeegyada', nWork:'Shaqooyinka', nAbout:'Nagu saabsan', nTech:'Tiknoolajiyadda', nContact:'Xiriir', nProc:'Habka shaqada', start:'Bilow mashruuc',
+  eyebrow:'Istuudiyo software · Puntland, Soomaaliya',
+  h1:'Waxaan dhisnaa xalal dijitaal ah oo <em>ganacsiyada hore u qaada.</em>',
+  heroP:'Waxaan naqshadeynaa oo dhisnaa app-yo mobile, websites, database-yo iyo software gaar ah oo ganacsiyada ka caawiya inay si caqli leh u shaqeeyaan oo u koraan.',
+  explore:'Eeg adeegyadayada', tr1:'Android, iOS iyo Web', tr2:'Af-Soomaali iyo Ingiriisi', tr3:'Taageero kadib bilaabidda', heroCap:'Shaashado tusaale ah oo ka mid ah shaqooyinkayaga',
+  kSvc:'Adeegyadayada', svcH:'Wax kasta oo aad u baahan tahay si aad dijitaal u noqoto', svcP:'Fikradda ugu horreysa ilaa bilaabidda iyo taageerada, waan qorsheynaa, naqshadeynaa, dhisnaa oo daryeelnaa software-kaaga.',
+  s1t:'Dhisidda app-yada mobile-ka', s1d:'App-yo Android iyo iOS ah oo loo dhisay baahida dhabta ah ee isticmaalayaasha.',
+  s2t:'Dhisidda websites', s2d:'Websites ganacsi, web app-yo, portal-o iyo madal online ah.',
+  s3t:'Xalal database', s3d:'Kaydin xog oo ammaan ah, nidaamyo maamul iyo naqshadda database.',
+  s4t:'Naqshadda UI/UX', s4d:'Shaashado casri ah, fudud oo si dabiici ah loo fahmo.',
+  s5t:'Software ganacsi', s5d:'Nidaamyada dugsiga, bakhaarka, gaarsiinta, maamulka iyo app-yo ganacsi oo gaar ah.',
+  s6t:'IT iyo adeegyada cloud', s6d:'Soo saarid, martigelin, kaabayaasha cloud, taageero farsamo iyo talo-bixin.',
+  learn:'Wax badan ka ogow', inc:'Waxa ku jira', startThis:'Bilow mashruucan',
+  kWork:'Shaqooyinkayaga', workH:'Software-ka aan naqshadeyno oo dhisno', workP:'Tusaalooyin nidaamyada aan samayno. Fur mashruuc kasta si aad u aragto shaashadda oo dhan iyo waxa uu qabto.',
+  workNote:'Kuwani waa mashaariic tusaale iyo fikrad ah oo NexaStack u samaysay si ay shaqadeeda u muujiso. Shaashaduhu waxay isticmaalaan xog tusaale ah.',
+  demo:'Tusaale', view:'Eeg tusaalaha', feat:'Waxyaabaha ugu muhiimsan', similar:'Bilow mashruuc la mid ah',
+  kTech:'Tiknoolajiyadda', techH:'Qalab casri ah oo la tijaabiyay', techP:'Qalabka aan maanta wax ku dhisno iyo kuwa aan baranayno. Waxaan doorannaa waxa ku habboon mashruucaaga iyo miisaaniyaddaada.', inUse:'Waa la isticmaalaa', learning:'Waa la baranayaa',
+  tf:'Frontend', tm:'Dhisidda mobile-ka', tb:'Backend', td:'Database', ti:'Qalabka iyo kaabayaasha',
+  kAbout:'Ku saabsan NexaStack', aboutH:'Tiknoolajiyaddu waa inay ganacsiga fududeyso.',
+  aboutP:'NexaStack waa istuudiyo software oo ku yaal Puntland, Soomaaliya. Waxaan diiradda saarnaa xalal dijitaal ah oo waxtar leh: app-yo, websites iyo nidaamyo ka caawiya ganacsiyada, dugsiyada iyo hay\'adaha inay waqti badbaadiyaan, khaladaadka yareeyaan oo dadka si fiican u adeegaan. Wax kasta oo aan dhisno wuxuu ku shaqeyn karaa Af-Soomaali iyo Ingiriisi.',
+  misH:'Hadafkayaga', misP:'Inaan dhisno software la isku halleyn karo oo fudud, kaas oo xalliya dhibaatooyinka dhabta ah ee ganacsiyada iyo hay\'adaha deegaanka.',
+  visH:'Aragtidayada', visP:'Soomaali ay ganacsi, dugsi iyo hay\'ad kastaa isticmaali karaan tiknoolajiyad wanaagsan si ay u koraan.',
+  v1t:'Hal-abuur', v1d:'Waxaan raadinnaa habab fudud oo casri ah oo lagu xalliyo dhibaatooyin hore.', v2t:'La isku halleyn karo', v2d:'Software sii shaqeeya, kayd iyo taageero leh.', v3t:'Tayo', v3d:'Code nadiif ah, tijaabin taxaddar leh iyo dareen faahfaahinta.', v4t:'Daahfurnaan', v4d:'Qiimo, waqti iyo horumar cad. Lama filaan ma jiro.', v5t:'Macmiilka ayaa ugu horreeya', v5d:'Waxaan u dhisnaa isticmaalayaashaada iyo habka aad u shaqeyso.',
+  ap1t:'Ka bilow yar', ap1d:'Waxaan marka hore soo saarnaa nooca ugu waxtarka badan, kadibna waxaan ku hagaajinnaa ra\'yigaaga.', ap2t:'Adiga ayaan kula dhisnaa', ap2d:'App-ka waxaad ku tijaabinaysaa taleefankaaga inta aan dhisayno.', ap3t:'Waan kula joognaa', ap3d:'Bilaabidda kadib waan martigelinnaa, hagaajinnaa oo cusboonaysiinnaa software-kaaga.',
+  kProc:'Habka horumarinta', procH:'Sida aan kuula shaqeyno', procP:'Hab cad, si aad mar walba u ogaato waxa socda iyo waxa xiga.',
+  st1t:'Baaritaan', st1d:'Fahmidda baahiyahaaga iyo hadafyadaada.', st2t:'Qorshayn', st2d:'Qorsheynta waxyaabaha iyo dhismaha.', st3t:'Naqshad', st3d:'Samaynta shaashadaha iyo khibradda isticmaalaha.', st4t:'Dhisid', st4d:'Dhisidda alaabta dhabta ah.', st5t:'Tijaabin', st5d:'Wax walba la tijaabiyo, dhibaatooyinkana la xalliyo.', st6t:'Soo saarid', st6d:'Ka bilaabid web-ka ama dukaamada app-yada.', st7t:'Taageero', st7d:'Dayactir iyo hagaajin joogto ah.',
+  kContact:'Bilow mashruuc', ctH:'Aan wada dhisno wax waxtar leh.', ctP:'Noo sheeg fikraddaada. Waxaan kugu soo jawaabi doonnaa WhatsApp ama taleefan, talo-bixinta koowaadna waa bilaash.',
+  emailL:'Iimayl', locL:'Goobta', loc:'Puntland, Soomaaliya',
+  fH:'Codsiga mashruuca', fHint:'Meelaha calaamadda * leh waa qasab.', fName:'Magacaaga', fPhone:'Taleefan ama WhatsApp', fEmail:'Iimayl', opt:'(ikhtiyaari)', fType:'Nooca mashruuca', fDesc:'Sharaxaadda mashruuca', fBudget:'Miisaaniyadda', fWhen:'Goorma ayaad u baahan tahay?',
+  o1:'App mobile', o2:'Website', o3:'Xal database', o4:'Naqshadda UI/UX', o5:'Software ganacsi', o6:'IT iyo cloud', o7:'Wax kale', ns:'Weli ma hubo', b1:'Ka yar $300', b4:'Ka badan $2,000', w1:'Sida ugu dhakhsaha badan', w2:'Hal bil gudaheed', w3:'2–3 bilood',
+  send:'Dir codsiga', privNote:'Faahfaahintaada waxaan u isticmaalnaa oo keliya inaan kaaga jawaabno codsigaaga.', privLink:'Siyaasadda qarsoodiga',
+  okH:'Mahadsanid! Codsigaaga waa la diray.', okP:'Dhawaan ayaan kula soo xiriiri doonnaa. Si aad jawaab dhakhso ah u hesho, waxaad sidoo kale WhatsApp noogu soo diri kartaa.', waSend:'Ku dir WhatsApp', again:'Dir codsi kale',
+  badH:'Codsigaaga lama diri karin.', badP:'Fadlan hubi internet-kaaga oo mar kale isku day, ama WhatsApp ku dir. Faahfaahintaadu horey ayay fariinta ugu qoran tahay.', retry:'Mar kale isku day',
+  fAbout:'Software iyo xalal dijitaal ah oo ka yimid Puntland, Soomaaliya. App-yo mobile, websites, database-yo iyo nidaamyo ganacsi.', fNav:'Bogagga', rights:'Xuquuqda oo dhan way dhowran tahay.',
+
+  s1i0:'App-yo Android iyo iOS (Expo / React Native)', s1i1:'Gelid, khariidad, sawirro, wada-sheekeysi iyo ogeysiisyo', s1i2:'Soo saarid Google Play iyo App Store',
+  s2i0:'Websites shirkadeed iyo bogag hordhac ah', s2i1:'Web app-yo, portal-o iyo dukaamo online ah', s2i2:'Dhakhso, taleefanka ku habboon oo si fudud loo cusboonaysiiyo',
+  s3i0:'Naqshadda database (PostgreSQL / Supabase)', s3i1:'Gelid ammaan ah iyo kayd (backup)', s3i2:'Xogta oo laga soo rarayo Excel ama warqad',
+  s4i0:'Naqshadda shaashadaha ka hor inta aan code la qorin', s4i1:'Socod cad oo isticmaale cusub fahmo', s4i2:'Qaab Af-Soomaali iyo Ingiriisi ah',
+  s5i0:'Nidaamyada dugsiga, bakhaarka iyo gaarsiinta', s5i1:'Warbixinno, dashboard-yo iyo daabacaad', s5i2:'Loo dhisay habka ay kooxdaadu horey u shaqeyso',
+  s6i0:'Martigelinta iyo soo saarista app-kaaga ama website-kaaga', s6i1:'Domain, iimayl iyo dejinta cloud', s6i2:'Taageero iyo cusboonaysiin bille ah',
+  p1f0:'Diiwaanka ardayda iyo fasallada', p1f1:'Xaadiriska maalinlaha ah ee fasal kasta', p1f2:'Buundooyinka imtixaanka, darajooyinka iyo shahaadooyinka', p1f3:'La socodka lacagta iyo xusuusin',
+  p2f0:'Maqaayado, raashin iyo farmashiye', p2f1:'Gaadhi iyo bixin EVC Plus / caddaan', p2f2:'La socod toos ah oo dalabka iyo mootada', p2f3:'App-yada dukaanka iyo mootada',
+  p3f0:'Alaab leh SKU iyo qaybo', p3f1:'Diiwaanka alaabta soo gasha iyo ka baxda', p3f2:'Digniin marka alaabtu yaraato ama dhammaato', p3f3:'Alaab-keenayaal iyo dalabaad iibsi',
+  p4f0:'Liiska alaabta iyo raadin', p4f1:'Gaadhi, dhimis iyo alaab la keydiyay', p4f2:'Bixin EVC Plus, Zaad ama caddaan', p4f3:'Maamul alaabta iyo dalabaadka',
+  p5f0:'Dakhliga iyo dalabaadka waqti ka waqti', p5f1:'Iibka laan kasta', p5f2:'Hadafyo iyo yoolal bille ah', p5f3:'Warbixinno la soo dejin karo',
+  p6f0:'Liiska guryaha iyo xaaladdooda', p6f1:'Kiraystayaasha iyo lacag-bixinta kirada', p6f2:'Xusuusin lacagta daahday', p6f3:'Jadwalka booqashooyinka',
+  p1c:'Web app', p1t:'Nidaamka maamulka dugsiga', p1d:'Wuxuu beddelaa diiwaannada warqadda iyo Excel-ka, isagoo meel keliya ku haya ardayda, xaadiriska, imtixaannada iyo lacagta.',
+  p2c:'App mobile', p2t:'App gaarsiinta cuntada', p2d:'Macaamiishu waxay ka dalbadaan maqaayadaha iyo dukaamada, waxay ku bixiyaan EVC Plus ama lacag caddaan ah, waxayna si toos ah ula socdaan mootada.',
+  p3c:'Software ganacsi', p3t:'Nidaamka maamulka bakhaarka', p3d:'Wuxuu si sax ah u muujiyaa waxa bakhaarka ku jira, waxa sii dhammaanaya iyo waxa u baahan in dib loo dalbado.',
+  p4c:'Website', p4t:'Website ganacsi online ah', p4d:'Dukaanka wuxuu siiyaa suuq online ah oo macaamiishu ku eegaan alaabta, gaadhiga ku daraan oo ku bixiyaan lacagta mobile-ka.',
+  p5c:'Dashboard', p5t:'Dashboard ganacsi', p5d:'Iibka, dalabaadka iyo kharashka laamaha oo dhan wuxuu milkiilaha u keenaa hal muuqaal oo cad.',
+  p6c:'Nidaam gaar ah', p6t:'Nidaam maamul oo gaar ah', p6d:'Nidaam maamulka kirada guryaha iyo dukaamada: liisaska, kiraystayaasha, booqashooyinka iyo lacag-bixinta kirada meel keliya.'
+};
+const MSG = {
+  en:{name:'Please enter your name (at least 2 letters).', phone:'Please enter a valid phone or WhatsApp number.', email:'Please enter a valid email address, or leave it empty.', desc:'Please describe your project in a few words (at least 10 letters).', sending:'Sending…', ph:'What should your app or website do? Who will use it?', hello:'Hello NexaStack, I would like to start a project.'},
+  so:{name:'Fadlan geli magacaaga (ugu yaraan 2 xaraf).', phone:'Fadlan geli lambar taleefan ama WhatsApp oo sax ah.', email:'Fadlan geli iimayl sax ah, ama banaan uga tag.', desc:'Fadlan dhawr eray ku sharax mashruucaaga (ugu yaraan 10 xaraf).', sending:'Waa la dirayaa…', ph:'Maxay app-kaaga ama website-kaagu qaban doonaan? Yaa isticmaali doona?', hello:'Asc NexaStack, waxaan rabaa inaan bilaabo mashruuc.'}
+};
+
+/* render */
+const chev = '<svg><use href="#i-chev"/></svg>';
+$('svc').innerHTML = SVC.map((s, i) => `<article class="card rv"><div class="ico">${I[s[0]]}</div><h3 data-t="${s[1]}t">${s[2]}</h3><p data-t="${s[1]}d">${s[3]}</p>
+  <div class="more"><button type="button" aria-expanded="false" aria-controls="m${i}"><span data-t="learn">Learn more</span>${chev}</button>
+  <div id="m${i}" hidden><ul>${s[5].map((x, j) => `<li data-t="${s[1]}i${j}">${x}</li>`).join('')}</ul><a href="#contact" data-type="${s[4]}"><span data-t="startThis">Start this project</span> →</a></div></div></article>`).join('');
+$('fSvc').innerHTML = SVC.map(s => `<li><a href="#services" data-t="${s[1]}t">${s[2]}</a></li>`).join('');
+$('work-grid').innerHTML = PROJ.map((p, i) => `<article class="card pj rv">
+  <button class="shot" type="button" data-p="${i}" aria-label="${p[3]}"><img src="images/work/${p[0]}-sm.webp" width="960" height="600" loading="lazy" alt="${p[3]} screen"><span class="tagx" data-t="demo">Demo</span></button>
+  <div class="bd"><span class="cat" data-t="${p[1]}c">${p[2]}</span><h3 data-t="${p[1]}t">${p[3]}</h3><p data-t="${p[1]}d">${p[4]}</p>
+  <div class="chips">${p[5].map(t => `<span>${t}</span>`).join('')}</div>
+  <button class="btn out" type="button" data-p="${i}"><span data-t="view">View demo</span><svg><use href="#i-arrow"/></svg></button></div></article>`).join('');
+const logo = k => `<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#${LOGO[k][1]}" d="${LOGO[k][2]}"/></svg>`;
+$('tech').innerHTML = TECH.map(c => `<div class="card rv"><h3 data-t="${c[1]}">${c[0]}</h3><ul class="tl">${c[2].map(t => `<li>${logo(t[0])}${t[1]}<span class="st${t[2] === 'learn' ? ' l' : ''}" data-t="${t[2] === 'learn' ? 'learning' : 'inUse'}">${t[2] === 'learn' ? 'Learning' : 'In use'}</span></li>`).join('')}</ul></div>`).join('');
+$('values').innerHTML = VALUES.map(v => `<div class="card rv"><div class="ico">${I[v[0]]}</div><h3 data-t="${v[1]}t">${v[2]}</h3><p data-t="${v[1]}d">${v[3]}</p></div>`).join('');
+$('approach').innerHTML = APPROACH.map(a => `<div><b data-t="${a[0]}t">${a[1]}</b><span data-t="${a[0]}d">${a[2]}</span></div>`).join('');
+$('steps').innerHTML = STEPS.map((s, i) => `<li><span class="n">${i + 1}</span><h3 data-t="st${i + 1}t">${s[0]}</h3><p data-t="st${i + 1}d">${s[1]}</p></li>`).join('');
+
+/* language */
+const EN = {};
+document.querySelectorAll('[data-t]').forEach(el => { const k = el.dataset.t; if (!(k in EN)) EN[k] = el.hasAttribute('data-html') ? el.innerHTML : el.textContent; });
 const waLink = t => 'https://wa.me/' + WA + (t ? '?text=' + encodeURIComponent(t) : '');
 function setLang(l) {
-  lang = l; document.documentElement.lang = l;
-  document.querySelectorAll('[data-t]').forEach(el => { const k = el.dataset.t, v = l === 'so' && SO[k] ? SO[k] : EN[k]; if (HTMLKEYS.has(k)) el.innerHTML = v; else el.textContent = v; });
+  lang = l; document.documentElement.lang = l === 'so' ? 'so' : 'en';
+  document.querySelectorAll('[data-t]').forEach(el => { const k = el.dataset.t, v = l === 'so' && SO[k] ? SO[k] : EN[k]; if (v === undefined) return; if (el.hasAttribute('data-html')) el.innerHTML = v; else el.textContent = v; });
   $('desc').placeholder = MSG[l].ph;
   $('lEn').setAttribute('aria-pressed', l === 'en'); $('lSo').setAttribute('aria-pressed', l === 'so');
-  $('waTop').href = waLink(MSG[l].hello); $('waNum').href = waLink(MSG[l].hello);
+  ['waCard', 'waFoot'].forEach(id => $(id).href = waLink(MSG[l].hello));
+  document.querySelectorAll('.f .e').forEach(e => { if (e.textContent) { const id = e.id.slice(2); e.textContent = MSG[l][id]; } });
   try { localStorage.setItem('lang', l); } catch (e) {}
 }
 $('lEn').onclick = () => setLang('en'); $('lSo').onclick = () => setLang('so');
-setLang('en');
-try { if (localStorage.getItem('lang') === 'so') setLang('so'); } catch (e) {}
-// active nav link
-const links = [...document.querySelectorAll('nav .links a')];
-const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
-['top', 'services', 'work', 'about', 'request'].forEach(id => io.observe($(id)));
-function summary(d) {
-  return 'New request (NexaStack)\nName: ' + d.name + '\nPhone: ' + d.phone + '\nType: ' + d.app_type + '\nBudget: ' + d.budget + '\nWhen: ' + d.timeline + '\n\n' + d.description;
+let saved = 'en'; try { saved = localStorage.getItem('lang') === 'so' ? 'so' : 'en'; } catch (e) {}
+setLang(saved);
+
+/* mobile menu */
+const burger = $('burger'), mnav = $('mnav');
+const menu = open => { burger.setAttribute('aria-expanded', open); mnav.classList.toggle('open', open); };
+burger.onclick = () => menu(burger.getAttribute('aria-expanded') !== 'true');
+mnav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu(false)));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
+window.addEventListener('resize', () => { if (innerWidth > 960) menu(false); });
+
+/* service details */
+document.querySelectorAll('.more button').forEach(b => b.onclick = () => { const open = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', open); $(b.getAttribute('aria-controls')).hidden = !open; });
+document.addEventListener('click', e => { const a = e.target.closest('a[data-type]'); if (a) $('type').value = a.dataset.type; });
+
+/* project dialog */
+const dlg = $('dlg');
+const TYPE_OF = ['Business software', 'Mobile app', 'Business software', 'Website', 'Business software', 'Business software'];
+function openProject(i) {
+  const p = PROJ[i], k = p[1];
+  $('dlgImg').src = `images/work/${p[0]}.webp`; $('dlgImg').alt = p[3] + ' screen';
+  $('dlgC').textContent = L(p[2], SO[k + 'c']); $('dlgT').textContent = L(p[3], SO[k + 't']); $('dlgP').textContent = L(p[4], SO[k + 'd']);
+  $('dlgTech').innerHTML = p[5].map(t => `<span>${t}</span>`).join('');
+  $('dlgF').innerHTML = p[6].map((f, j) => `<li><svg><use href="#i-checkc"/></svg>${L(f, SO[k + 'f' + j])}</li>`).join('');
+  $('dlgGo').dataset.type = TYPE_OF[i];
+  if (dlg.showModal) dlg.showModal(); else dlg.setAttribute('open', '');
 }
-$('f').addEventListener('submit', async ev => {
-  ev.preventDefault();
-  const m = MSG[lang], err = $('err');
-  const d = { name: $('name').value.trim(), phone: $('phone').value.trim(), app_type: $('type').value, description: $('desc').value.trim(), budget: $('budget').value, timeline: $('when').value };
-  err.textContent = '';
-  if (d.name.length < 2) { err.textContent = m.name; $('name').focus(); return; }
-  if (d.phone.replace(/[^0-9]/g, '').length < 7) { err.textContent = m.phone; $('phone').focus(); return; }
-  if (d.description.length < 5) { err.textContent = m.desc; $('desc').focus(); return; }
-  const btn = $('send'); btn.disabled = true; btn.textContent = m.sending;
+document.querySelectorAll('[data-p]').forEach(b => b.onclick = () => openProject(+b.dataset.p));
+const closeDlg = () => dlg.close ? dlg.close() : dlg.removeAttribute('open');
+$('dlgX').onclick = closeDlg; $('dlgGo').addEventListener('click', closeDlg);
+dlg.addEventListener('click', e => { if (e.target === dlg) closeDlg(); });
+
+/* active link + reveal */
+const navLinks = [...document.querySelectorAll('.links a')];
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
+['home', 'services', 'work', 'technologies', 'about', 'process', 'contact'].forEach(id => io.observe($(id)));
+if ('IntersectionObserver' in window) {
+  const rv = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); rv.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('.rv').forEach((el, i) => { el.style.transitionDelay = (i % 3) * 70 + 'ms'; rv.observe(el); });
+} else document.querySelectorAll('.rv').forEach(el => el.classList.add('in'));
+
+/* form */
+const F = $('f');
+const fields = { name: v => v.length >= 2, phone: v => v.replace(/\D/g, '').length >= 7 && v.length <= 25, email: v => !v || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v), desc: v => v.length >= 10 };
+function check(id) {
+  const el = $(id), ok = fields[id](el.value.trim());
+  el.setAttribute('aria-invalid', !ok); $('e-' + id).textContent = ok ? '' : MSG[lang][id];
+  return ok;
+}
+Object.keys(fields).forEach(id => { $(id).addEventListener('blur', () => { if ($(id).value) check(id); }); $(id).addEventListener('input', () => { if ($(id).getAttribute('aria-invalid') === 'true') check(id); }); });
+let last = null;
+function payload() {
+  const email = $('email').value.trim(), desc = $('desc').value.trim();
+  return { name: $('name').value.trim(), phone: $('phone').value.trim(), app_type: $('type').value, description: email ? desc + '\n\nEmail: ' + email : desc, budget: $('budget').value, timeline: $('when').value };
+}
+const summary = d => 'New project request (NexaStack)\nName: ' + d.name + '\nPhone: ' + d.phone + '\nType: ' + d.app_type + '\nBudget: ' + d.budget + '\nWhen: ' + d.timeline + '\n\n' + d.description;
+const btn = $('send'), btnHTML = btn.innerHTML;
+async function submit(d) {
+  btn.disabled = true; btn.innerHTML = '<span class="spin" aria-hidden="true"></span><span>' + MSG[lang].sending + '</span>';
   let ok = false;
-  try { const r = await fetch(SB, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify(d) }); ok = r.ok; } catch (e) { ok = false; }
-  $('f').hidden = true; $('done').hidden = false;
-  $('doneH').textContent = ok ? m.okH : m.failH; $('doneP').textContent = ok ? m.okP : m.failP;
-  $('waDone').href = waLink(summary(d));
-  $('done').scrollIntoView({ behavior: 'smooth', block: 'center' });
-});
-['name', 'phone', 'desc'].forEach(id => $(id).addEventListener('input', () => { $('err').textContent = ''; }));
+  try {
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 15000);
+    const r = await fetch(SB, { method: 'POST', headers: { apikey: KEY, 'Content-Type': 'application/json', Prefer: 'return=minimal' }, body: JSON.stringify(d), signal: ctl.signal });
+    clearTimeout(t); ok = r.ok;
+  } catch (e) { ok = false; }
+  btn.disabled = false; btn.innerHTML = btnHTML; setLang(lang);
+  F.hidden = true; const box = ok ? $('ok') : $('bad'); box.hidden = false;
+  $(ok ? 'waOk' : 'waBad').href = waLink(summary(d));
+  box.focus({ preventScroll: true }); box.scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
+F.addEventListener('submit', ev => {
+  ev.preventDefault();
+  const bad = Object.keys(fields).filter(id => !check(id));
+  if (bad.length) { $(bad[0]).focus(); return; }
+  last = payload(); submit(last);
+});
+$('retry').onclick = () => { $('bad').hidden = true; F.hidden = false; submit(last); };
+$('again').onclick = () => { F.reset(); $('ok').hidden = true; F.hidden = false; $('name').focus(); };
+})();
 </script>
 </body>
 </html>
